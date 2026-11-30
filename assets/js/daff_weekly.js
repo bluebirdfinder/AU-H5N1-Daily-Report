@@ -1,5 +1,5 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-11-29T16:39:47Z",
+ "fetched_at_utc": "2026-11-30T03:51:54Z",
  "total_events": 753,
  "dated_events": 620,
  "undated_events": 133,
@@ -211,9 +211,14 @@ window.daffWeeklyEmbedded = {
    "start": "2026-11-23",
    "total": 0,
    "by_state": {}
+  },
+  {
+   "start": "2026-11-30",
+   "total": 0,
+   "by_state": {}
   }
  ],
- "incomplete_from": "2026-11-16",
+ "incomplete_from": "2026-11-23",
  "monthly": {
   "2026-06": {
    "total": 6,
@@ -304,7 +309,7 @@ window.daffWeeklyEmbedded = {
    "aus": {
     "known_lgas": 123,
     "recent": 16,
-    "prev": 36
+    "prev": 33
    }
   },
   "nsw_lga_last": [

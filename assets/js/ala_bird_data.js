@@ -1,6 +1,6 @@
 window.alaBirdDataEmbedded = {
-  "fetched_at_utc": "2026-11-29T16:40:32Z",
-  "fetched_at_taipei": "2026-11-30 00:40:32",
+  "fetched_at_utc": "2026-11-30T03:52:22Z",
+  "fetched_at_taipei": "2026-11-30 11:52:22",
   "source": "Atlas of Living Australia (Biocache API)",
   "available": true,
   "unavailable_reason": "",
@@ -217,8 +217,8 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Pink-eared Duck",
-      "scientificName": "Malacorhynchus membranaceus",
+      "commonName": "Nankeen Night-heron",
+      "scientificName": "Nycticorax caledonicus",
       "lat": -37.748115,
       "lng": 145.088929,
       "obsDate": "2026-11-15 13:51 UTC",
@@ -227,8 +227,8 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Nankeen Night-heron",
-      "scientificName": "Nycticorax caledonicus",
+      "commonName": "Pink-eared Duck",
+      "scientificName": "Malacorhynchus membranaceus",
       "lat": -37.748115,
       "lng": 145.088929,
       "obsDate": "2026-11-15 13:51 UTC",
