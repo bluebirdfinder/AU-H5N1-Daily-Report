@@ -1,7 +1,7 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-11-30T03:51:54Z",
- "total_events": 753,
- "dated_events": 620,
+ "fetched_at_utc": "2026-11-30T11:05:26Z",
+ "total_events": 754,
+ "dated_events": 621,
  "undated_events": 133,
  "weeks": [
   {
@@ -209,8 +209,10 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-11-23",
-   "total": 0,
-   "by_state": {}
+   "total": 1,
+   "by_state": {
+    "NSW": 1
+   }
   },
   {
    "start": "2026-11-30",
@@ -267,9 +269,9 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-11": {
-   "total": 19,
+   "total": 20,
    "by_state": {
-    "NSW": 8,
+    "NSW": 9,
     "SA": 10,
     "VIC": 1
    }
@@ -299,20 +301,25 @@ window.daffWeeklyEmbedded = {
    "Parkes"
   ],
   "central_west_events": 0,
-  "nsw_events": 86,
+  "nsw_events": 87,
   "known_lga_28d": {
    "nsw": {
     "known_lgas": 25,
-    "recent": 6,
+    "recent": 7,
     "prev": 8
    },
    "aus": {
     "known_lgas": 123,
-    "recent": 16,
+    "recent": 17,
     "prev": 33
    }
   },
   "nsw_lga_last": [
+   {
+    "lga": "Ku-ring-gai",
+    "last": "2026-11-23",
+    "n": 2
+   },
    {
     "lga": "Clarence Valley",
     "last": "2026-11-16",
@@ -357,16 +364,11 @@ window.daffWeeklyEmbedded = {
     "lga": "Newcastle",
     "last": "2026-10-28",
     "n": 1
-   },
-   {
-    "lga": "Parramatta",
-    "last": "2026-10-22",
-    "n": 1
    }
   ]
  },
  "species_birds": {
-  "Crested Tern": 468,
+  "Crested Tern": 469,
   "Silver Gull": 79,
   "Giant Petrel": 18,
   "Pacific Gull": 22,
@@ -375,6 +377,6 @@ window.daffWeeklyEmbedded = {
   "Little Penguin": 16,
   "Falcon & Other": 96
  },
- "bird_events": 731,
+ "bird_events": 732,
  "mammal_events": 22
 };
