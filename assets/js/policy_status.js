@@ -2,7 +2,7 @@
  * 更新政策時只改下面的資料，並同步 asof（官方原文最後取得日）；不要再改各頁面的寫死文字。
  * 這是人工維護的資料檔，h5n1.py 不會覆寫它。 */
 window.policyStatusEmbedded = {
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "note": "各州家禽圈養令現況。首頁政策卡與風險評估頁共用此檔，更新時只改這裡；asof＝官方原文最後取得日（超過 14 天頁面會顯示 ⚠️）。",
   "items": [
     {
@@ -25,18 +25,18 @@ window.policyStatusEmbedded = {
     {
       "state": "NSW",
       "tone": "emerald",
-      "asof": "2026-11-26",
+      "asof": "2026-11-30",
       "zh": {
-        "title": "新州 (NSW) · 自願性圈養建議已延長至 2026 年 11 月 28 日",
-        "short": "自願性建議（非強制命令）：新州首席獸醫官將自願圈養建議再延長 28 天，至 2026-11-28，之後視疫情檢討（NSW DPIRD 產業通報 2026-10-27）。",
+        "title": "新州 (NSW) · 自願性圈養建議原定 2026 年 11 月 28 日到期，續延與否待官方公告",
+        "short": "自願性建議（非強制命令）：最近一次公告（NSW DPIRD 產業通報 2026-10-27）延長至 2026-11-28；該日期已過，截至 2026-11-30 尚未查到新一期公告。",
         "body": "NSW DPIRD 產業通報（2026-10-27）：新州首席獸醫官因野生鳥類持續檢出，將<strong class=\"text-emerald-300\">自願性家禽圈養建議</strong>再延長 28 天，<strong class=\"text-emerald-300\">至 2026 年 11 月 28 日</strong>；建議將持續依疫情演變檢討，若風險狀況改變可能修訂，並會通知業界。這是建議而非強制命令。",
-        "note": "本站註：此建議將於 2026-11-28 到期，到期後是否續延需待官方公告，本站尚未取得 11/28 之後的公告。來源是 NSW DPIRD 作者於 extensionaus 發布的產業通報（2026-10-27），不是 nsw.gov.au 主頁原文；nsw.gov.au 家禽業者頁（2026-11-26 讀取）本身不含圈養建議的日期。"
+        "note": "本站註：此建議原定 2026-11-28 到期。2026-11-30 查核 extensionaus 的 NSW DPIRD 通報列表，最新一期仍是 2026-10-27，尚無 11/28 之後的公告，因此是否續延、調整或失效目前不明，請勿把 11/28 當作現行期限。來源是 NSW DPIRD 作者於 extensionaus 發布的產業通報（2026-10-27），不是 nsw.gov.au 主頁原文；nsw.gov.au 家禽業者頁（2026-11-26 讀取）本身不含圈養建議的日期。"
       },
       "en": {
-        "title": "NSW · Voluntary housing recommendation extended to 28 November 2026",
-        "short": "A voluntary recommendation (not a mandatory order): the NSW Chief Veterinary Officer extended it by a further 28 days, to 28 Nov 2026, with review to follow (NSW DPIRD industry update, 27 Oct 2026).",
+        "title": "NSW · Voluntary housing recommendation was due to expire on 28 November 2026; any extension awaits an official announcement",
+        "short": "A voluntary recommendation (not a mandatory order): the latest announcement (NSW DPIRD industry update, 27 Oct 2026) extended it to 28 Nov 2026; that date has passed and no newer announcement had been found as of 30 Nov 2026.",
         "body": "NSW DPIRD industry update (27 Oct 2026): because of continued detections in wild birds, the NSW Chief Veterinary Officer extended the <strong class=\"text-emerald-300\">voluntary housing recommendation for poultry</strong> by a further 28 days, <strong class=\"text-emerald-300\">until 28 November 2026</strong>. It will keep being reviewed as the disease situation evolves; if the risk profile changes it may be amended and industry will be informed. This is a recommendation, not a mandatory order.",
-        "note": "Site note: the recommendation expires on 28 Nov 2026, and whether it is extended again depends on a later official announcement, which this site has not yet obtained. The source is the NSW DPIRD industry update (27 Oct 2026) published on extensionaus, not the nsw.gov.au home page text; the nsw.gov.au poultry producers page (read 2026-11-26) does not itself state the housing recommendation or its date."
+        "note": "Site note: the recommendation was due to expire on 28 Nov 2026. On 30 Nov 2026 the NSW DPIRD update list on extensionaus was checked and the latest issue was still 27 Oct 2026, so there is no announcement after 28 Nov; whether it was extended, amended or lapsed is unknown, and 28 Nov should not be read as the current deadline. The source is the NSW DPIRD industry update (27 Oct 2026) published on extensionaus, not the nsw.gov.au home page text; the nsw.gov.au poultry producers page (read 2026-11-26) does not itself state the housing recommendation or its date."
       }
     }
   ]
