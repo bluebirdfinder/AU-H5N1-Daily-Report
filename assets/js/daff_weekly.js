@@ -1,7 +1,7 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-11-30T20:41:23Z",
- "total_events": 754,
- "dated_events": 621,
+ "fetched_at_utc": "2026-12-01T11:20:12Z",
+ "total_events": 755,
+ "dated_events": 622,
  "undated_events": 133,
  "weeks": [
   {
@@ -209,9 +209,10 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-11-23",
-   "total": 1,
+   "total": 2,
    "by_state": {
-    "NSW": 1
+    "NSW": 1,
+    "SA": 1
    }
   },
   {
@@ -269,10 +270,10 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-11": {
-   "total": 20,
+   "total": 21,
    "by_state": {
     "NSW": 9,
-    "SA": 10,
+    "SA": 11,
     "VIC": 1
    }
   }
@@ -305,13 +306,13 @@ window.daffWeeklyEmbedded = {
   "known_lga_28d": {
    "nsw": {
     "known_lgas": 25,
-    "recent": 7,
-    "prev": 8
+    "recent": 6,
+    "prev": 9
    },
    "aus": {
-    "known_lgas": 123,
+    "known_lgas": 124,
     "recent": 17,
-    "prev": 33
+    "prev": 35
    }
   },
   "nsw_lga_last": [
@@ -378,5 +379,5 @@ window.daffWeeklyEmbedded = {
   "Falcon & Other": 96
  },
  "bird_events": 732,
- "mammal_events": 22
+ "mammal_events": 23
 };
