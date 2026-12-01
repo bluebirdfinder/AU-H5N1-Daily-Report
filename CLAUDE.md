@@ -129,6 +129,7 @@
 
 ## 開發規範
 
+- **交接只覆寫根目錄 `HANDOFF.md`**（唯一現況檔），不新增 `HANDOFF_日期.md`；完成的待辦從 HANDOFF.md 刪掉，根因與驗證寫進 `CHANGELOG.md`／`CLAUDE.md` 對應日期章節。新視窗開場只讀 `CLAUDE.md` 與 `HANDOFF.md`。
 - **溝通偏好（摘自使用者的全域 CLAUDE.md，另有全域設定時以全域為準）**：用白話解釋；多項進度用表格；任何任務回報大約完成百分比；流程與架構優先用 code block 畫文字圖；需要使用者決定時一律用 `AskUserQuestion` 選項卡片（選項 description 要寫清楚後果與建議，建議選項放第一個並標「（建議）」）；每次回覆結尾明講「有沒有需要使用者回答的事」。
 - CDN 白名單只能用 `cdnjs.cloudflare.com`，不可用 `cdn.jsdelivr.net` / `unpkg.com`（企業資安政策，見 AGENT.md）。
 - 中英文四組檔案（`index`/`index_en`、`risk_assessment`/`risk_assessment_en`、`risk_assessment_slides`/`risk_assessment_slides_en`）必須維持同步；改一邊時記得另一邊——這次稽核發現的好幾個 bug 都是「中文版修過、英文版沒同步跟著改」（例如 NSW 事件數中文版寫 22、英文版某幾處寫的是完全不同的 17 或 456）。

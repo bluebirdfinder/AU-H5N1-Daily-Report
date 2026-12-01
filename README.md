@@ -188,5 +188,6 @@
 * **`.claude/skills/h5n1-data-audit/`**：稽核頁面數字/候鳥資料是否過期的標準流程 skill。
 * **`SOP.md`**：開發與發布標準作業程序 SOP。
 * **`walkthrough.md`**：開發與改版驗證紀錄。
-* **`task.md`**：任務排程與檢核表。
+* **`HANDOFF.md`**：唯一現況檔（待辦、千萬別做、環境坑；交接只覆寫它）。
+* **`task.md`**：已完成紀錄（現況與待辦在 `HANDOFF.md`）。
 

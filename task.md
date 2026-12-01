@@ -1,26 +1,8 @@
 # 任務清單與進度記錄 (Task Progress Record)
 
-## 📌 待辦與交接（新工作階段先讀這一節；最後更新 2026-11-26）
+## 📌 現況與待辦已移到 `HANDOFF.md`
 
-**環境與慣例**：工作在 claude.ai 雲端工作階段進行，改動一律經 PR 合併到 `main`（排程與手動觸發的 `auto_update.yml` 也跑在 GitHub，與任何本機電腦無關）。專案規則與資料陷阱在 `CLAUDE.md`，細節時間線看 `CLAUDE.md` 對應日期章節與 `CHANGELOG.md`。沙盒連不到 Chart.js/Leaflet CDN，**所有頁面圖形從未被目視驗證**。沙盒網路白名單實測結果見 `CLAUDE.md`「沙盒網路白名單實測」。
-
-**有日期的事**
-- [ ] **NSW 自願性圈養建議 2026-11-28 到期**（來源：NSW DPIRD 產業通報 2026-10-27，發布於 extensionaus.com.au）。到期後官方是否續延尚無公告；11/29 起檢查 `https://extensionaus.com.au/smallscalepoultry/` 的新一期通報（沙盒讀得到），有新原文才更新 `assets/js/policy_status.js` 的 NSW 項目＋`report_template.html`/`_en.html` 的 `policy-nsw` 備援文字，`asof` 同步改。已排一則 11/29 提醒，但它綁在當時的工作階段，**工作階段被回收可能不會送達，請不要只靠它**。
-
-**等排程 log 驗證（已改但真實環境尚未確認）**
-- [ ] `[NSW PowerBI 首次通報日]`／`[NSW PowerBI 對帳]`：11/24 依欄位名稱對應的修正，下次排程後讀 log 確認事件數合理（應為 NSW 86 左右，不是 5e13）。
-- [ ] `[濱鳥週觀測數 ...]`：11/18 改為只算 iNaturalist 後，ALA 的資料集欄位名（`dataResourceName`／`data_resource`）與是否取得資料。
-
-**需要人工決定**
-- [ ] `assets/js/purina_auth.js` 密碼門只是視覺遮罩（repo 是 public），要不要認真做存取控制，或不再宣稱「機密」。
-- [ ] 風險評估頁手寫的「流行病學推演」線重新校準；NSW 觀察指標看板的門檻值；是否用官方 xlsx 逐筆校正 `cases_events.json`。
-- [ ] iNaturalist「死亡」標註指標是否接入（只能當資料看板、需顯示樣本數；詳見 CLAUDE.md 2026-11-24）。
-- [ ] Movebank 目前為範例資料；要即時航跡需向 3 個 EAAF 研究的擁有者申請下載授權（使用者端行動）。
-
-**需要使用者端提供原文**
-- 維州農業局（`agriculture.vic.gov.au`）與 `www.dpird.nsw.gov.au` 被 Cloudflare 驗證頁擋住，沙盒讀不到；政策原文需使用者貼上，或請 GitHub runner 跑唯讀探針。維州圈養令已於 2026-10-16 結束，若重新實施，排程 log 的 `[VIC 政策原文診斷]` 會印出新的家禽管制令。
-
-**從未目視驗證**（需要人用瀏覽器看一次）：風險評估頁新增的「官方現況」政策行、濱鳥每週觀測數圖、NSW 看板「已知地區活動」、ALA 地圖圖層與 tooltip、首頁週趨勢圖。
+本檔只留「已完成紀錄」。現況、待辦、千萬別做與環境坑請看根目錄 `HANDOFF.md`（唯一現況檔，交接只覆寫它）。
 
 ## 🟢 已完成重點 (2026-11-26 Completed - v2.12.4 維州圈養令結束、NSW 圈養建議核對、出處更正)
 - [x] 維州：官方新聞稿證實家禽臨時圈養令 2026-10-16 結束；首頁政策卡與風險站共用 `policy_status.js`（PR #20）。
