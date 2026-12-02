@@ -1,6 +1,6 @@
 window.casesEventsEmbedded = {
-  "generated_at_utc": "2026-12-01T11:19:51Z",
-  "total_events": 755,
+  "generated_at_utc": "2026-12-02T05:14:56Z",
+  "total_events": 756,
   "negative_events": 2450,
   "hotline_reports": 36800,
   "negative_events_live": false,
@@ -10,14 +10,14 @@ window.casesEventsEmbedded = {
     "WA": 10,
     "SA": 352,
     "VIC": 250,
-    "NSW": 87,
+    "NSW": 88,
     "QLD": 2,
     "TAS": 53,
     "NT": 0,
     "ACT": 0
   },
   "species_counts": {
-    "Crested Tern": 585,
+    "Crested Tern": 586,
     "Silver Gull": 83,
     "Giant Petrel": 71,
     "Pacific Gull": 4,
