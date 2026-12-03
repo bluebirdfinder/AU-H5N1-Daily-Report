@@ -1,14 +1,15 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-12-02T17:56:56Z",
- "total_events": 756,
- "dated_events": 623,
- "undated_events": 133,
+ "fetched_at_utc": "2026-12-03T09:40:21Z",
+ "total_events": 757,
+ "dated_events": 652,
+ "undated_events": 105,
  "weeks": [
   {
    "start": "2026-06-15",
-   "total": 4,
+   "total": 5,
    "by_state": {
-    "WA": 4
+    "WA": 4,
+    "SA": 1
    }
   },
   {
@@ -20,16 +21,18 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-06-29",
-   "total": 2,
+   "total": 5,
    "by_state": {
-    "WA": 2
+    "WA": 2,
+    "SA": 3
    }
   },
   {
    "start": "2026-07-06",
-   "total": 5,
+   "total": 6,
    "by_state": {
     "WA": 4,
+    "SA": 1,
     "NSW": 1
    }
   },
@@ -40,26 +43,27 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-07-20",
-   "total": 1,
+   "total": 12,
    "by_state": {
-    "QLD": 1
+    "QLD": 1,
+    "SA": 11
    }
   },
   {
    "start": "2026-07-27",
-   "total": 31,
+   "total": 41,
    "by_state": {
-    "VIC": 29,
-    "SA": 2
+    "SA": 12,
+    "VIC": 29
    }
   },
   {
    "start": "2026-08-03",
-   "total": 44,
+   "total": 46,
    "by_state": {
+    "SA": 29,
     "VIC": 15,
-    "NSW": 2,
-    "SA": 27
+    "NSW": 2
    }
   },
   {
@@ -209,10 +213,11 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-11-23",
-   "total": 2,
+   "total": 3,
    "by_state": {
     "NSW": 1,
-    "SA": 1
+    "SA": 1,
+    "TAS": 1
    }
   },
   {
@@ -224,28 +229,29 @@ window.daffWeeklyEmbedded = {
  "incomplete_from": "2026-11-23",
  "monthly": {
   "2026-06": {
-   "total": 6,
+   "total": 7,
    "by_state": {
     "WA": 5,
+    "SA": 1,
     "NSW": 1
    }
   },
   "2026-07": {
-   "total": 19,
+   "total": 43,
    "by_state": {
+    "SA": 26,
     "WA": 5,
     "NSW": 1,
     "QLD": 1,
-    "VIC": 10,
-    "SA": 2
+    "VIC": 10
    }
   },
   "2026-08": {
-   "total": 327,
+   "total": 330,
    "by_state": {
+    "SA": 139,
     "VIC": 143,
     "NSW": 19,
-    "SA": 136,
     "TAS": 28,
     "QLD": 1
    }
@@ -270,11 +276,12 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-11": {
-   "total": 22,
+   "total": 23,
    "by_state": {
     "NSW": 10,
     "SA": 11,
-    "VIC": 1
+    "VIC": 1,
+    "TAS": 1
    }
   }
  },
@@ -310,9 +317,9 @@ window.daffWeeklyEmbedded = {
     "prev": 11
    },
    "aus": {
-    "known_lgas": 124,
-    "recent": 15,
-    "prev": 36
+    "known_lgas": 125,
+    "recent": 16,
+    "prev": 32
    }
   },
   "nsw_lga_last": [
@@ -370,7 +377,7 @@ window.daffWeeklyEmbedded = {
  },
  "species_birds": {
   "Crested Tern": 470,
-  "Silver Gull": 79,
+  "Silver Gull": 80,
   "Giant Petrel": 18,
   "Pacific Gull": 22,
   "Brown Skua": 4,
@@ -378,6 +385,6 @@ window.daffWeeklyEmbedded = {
   "Little Penguin": 16,
   "Falcon & Other": 96
  },
- "bird_events": 733,
+ "bird_events": 734,
  "mammal_events": 23
 };
