@@ -1,9 +1,9 @@
 window.gbifBirdDataEmbedded = {
-  "fetched_at_utc": "2026-12-04T11:22:49Z",
-  "fetched_at_taipei": "2026-12-04 19:22:49",
+  "fetched_at_utc": "2026-12-04T16:34:50Z",
+  "fetched_at_taipei": "2026-12-05 00:34:50",
   "source": "GBIF Global Biodiversity Information Facility (Excluding eBird duplicates)",
   "purpose": "Complement citizen science with scientific research, marine survey transects, and museum records",
-  "records_count": 420,
+  "records_count": 428,
   "records": [
     {
       "scientificName": "Thalasseus bergii",
@@ -1018,6 +1018,61 @@ window.gbifBirdDataEmbedded = {
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
+      "scientificName": "Puffinus tenuirostris",
+      "commonName": "Ardenna tenuirostris",
+      "lat": -38.2667,
+      "lng": 144.6711,
+      "eventDate": "2026-11-18",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus tenuirostris",
+      "commonName": "Ardenna tenuirostris",
+      "lat": -35.5145,
+      "lng": 138.7077,
+      "eventDate": "2026-11-23",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus tenuirostris",
+      "commonName": "Ardenna tenuirostris",
+      "lat": -35.5153,
+      "lng": 138.7316,
+      "eventDate": "2026-11-23",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus tenuirostris",
+      "commonName": "Ardenna tenuirostris",
+      "lat": -33.1186,
+      "lng": 151.6468,
+      "eventDate": "2026-11-17",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus tenuirostris",
+      "commonName": "Ardenna tenuirostris",
+      "lat": -37.4899,
+      "lng": 140.0653,
+      "eventDate": "2026-11-06",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
       "scientificName": "Puffinus pacificus",
       "commonName": "Ardenna pacifica",
       "lat": -28.2581,
@@ -1352,6 +1407,17 @@ window.gbifBirdDataEmbedded = {
       "commonName": "Ardenna carneipes",
       "lat": -34.0717,
       "lng": 152.169,
+      "eventDate": "2026-09-29",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus carneipes",
+      "commonName": "Ardenna carneipes",
+      "lat": -23.5792,
+      "lng": 151.6112,
       "eventDate": "2026-09-29",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
@@ -2288,6 +2354,28 @@ window.gbifBirdDataEmbedded = {
       "lat": -27.3226,
       "lng": 153.1233,
       "eventDate": "2026-11-10",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Calidris canutus",
+      "commonName": "Calidris canutus",
+      "lat": -36.1278,
+      "lng": 150.1233,
+      "eventDate": "2026-11-18",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Calidris canutus",
+      "commonName": "Calidris canutus",
+      "lat": -12.3348,
+      "lng": 130.9043,
+      "eventDate": "2026-11-17",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
