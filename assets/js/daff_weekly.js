@@ -1,8 +1,8 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-12-06T16:44:42Z",
- "total_events": 757,
- "dated_events": 652,
- "undated_events": 105,
+ "fetched_at_utc": "2026-12-07T03:53:48Z",
+ "total_events": 759,
+ "dated_events": 704,
+ "undated_events": 55,
  "weeks": [
   {
    "start": "2026-06-15",
@@ -51,17 +51,17 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-07-27",
-   "total": 41,
+   "total": 83,
    "by_state": {
-    "SA": 12,
+    "SA": 54,
     "VIC": 29
    }
   },
   {
    "start": "2026-08-03",
-   "total": 46,
+   "total": 54,
    "by_state": {
-    "SA": 29,
+    "SA": 37,
     "VIC": 15,
     "NSW": 2
    }
@@ -213,10 +213,10 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-11-23",
-   "total": 3,
+   "total": 5,
    "by_state": {
     "NSW": 1,
-    "SA": 1,
+    "SA": 3,
     "TAS": 1
    }
   },
@@ -224,9 +224,14 @@ window.daffWeeklyEmbedded = {
    "start": "2026-11-30",
    "total": 0,
    "by_state": {}
+  },
+  {
+   "start": "2026-12-07",
+   "total": 0,
+   "by_state": {}
   }
  ],
- "incomplete_from": "2026-11-23",
+ "incomplete_from": "2026-11-30",
  "monthly": {
   "2026-06": {
    "total": 7,
@@ -237,9 +242,9 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-07": {
-   "total": 43,
+   "total": 72,
    "by_state": {
-    "SA": 26,
+    "SA": 55,
     "WA": 5,
     "NSW": 1,
     "QLD": 1,
@@ -247,9 +252,9 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-08": {
-   "total": 330,
+   "total": 351,
    "by_state": {
-    "SA": 139,
+    "SA": 160,
     "VIC": 143,
     "NSW": 19,
     "TAS": 28,
@@ -276,10 +281,10 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-11": {
-   "total": 23,
+   "total": 25,
    "by_state": {
     "NSW": 10,
-    "SA": 11,
+    "SA": 13,
     "VIC": 1,
     "TAS": 1
    }
@@ -318,7 +323,7 @@ window.daffWeeklyEmbedded = {
    },
    "aus": {
     "known_lgas": 125,
-    "recent": 14,
+    "recent": 16,
     "prev": 31
    }
   },
@@ -381,10 +386,10 @@ window.daffWeeklyEmbedded = {
   "Giant Petrel": 18,
   "Pacific Gull": 22,
   "Brown Skua": 4,
-  "Cormorant": 28,
+  "Cormorant": 30,
   "Little Penguin": 16,
   "Falcon & Other": 96
  },
- "bird_events": 734,
+ "bird_events": 736,
  "mammal_events": 23
 };

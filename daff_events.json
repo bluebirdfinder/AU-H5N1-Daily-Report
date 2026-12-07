@@ -1,10 +1,10 @@
 {
- "fetched_at_utc": "2026-12-06T16:44:42Z",
+ "fetched_at_utc": "2026-12-07T03:53:48Z",
  "source": "https://www.agriculture.gov.au/sites/default/files/documents/H5_bird_flu_events.xlsx",
- "total_events": 757,
+ "total_events": 759,
  "events_by_state": {
   "WA": 10,
-  "SA": 352,
+  "SA": 354,
   "NSW": 88,
   "QLD": 2,
   "VIC": 250,
@@ -510,7 +510,7 @@
   },
   {
    "record_id": "SA-WB-026",
-   "date_sampled": null,
+   "date_sampled": "2026-07-29",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Wattle Range",
@@ -521,7 +521,7 @@
   },
   {
    "record_id": "SA-WB-027",
-   "date_sampled": null,
+   "date_sampled": "2026-07-29",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Wattle Range",
@@ -532,7 +532,7 @@
   },
   {
    "record_id": "SA-WB-028",
-   "date_sampled": null,
+   "date_sampled": "2026-07-29",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Wattle Range",
@@ -543,7 +543,7 @@
   },
   {
    "record_id": "SA-WB-029",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Robe",
@@ -554,7 +554,7 @@
   },
   {
    "record_id": "SA-WB-031",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Robe",
@@ -565,7 +565,7 @@
   },
   {
    "record_id": "SA-WB-032",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
@@ -576,7 +576,7 @@
   },
   {
    "record_id": "SA-WB-033",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
@@ -587,7 +587,7 @@
   },
   {
    "record_id": "SA-WB-034",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Yorke Peninsula",
@@ -598,7 +598,7 @@
   },
   {
    "record_id": "SA-WB-035",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
@@ -609,7 +609,7 @@
   },
   {
    "record_id": "SA-WB-036",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
@@ -620,7 +620,7 @@
   },
   {
    "record_id": "SA-WB-037",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
@@ -631,7 +631,7 @@
   },
   {
    "record_id": "SA-WB-038",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
@@ -642,18 +642,18 @@
   },
   {
    "record_id": "SA-WB-039",
-   "date_sampled": null,
+   "date_sampled": "2026-07-31",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
-   "locality": "North Page",
+   "locality": "The Pages",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
   },
   {
    "record_id": "SA-WB-040",
-   "date_sampled": null,
+   "date_sampled": "2026-07-31",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Holdfast Bay",
@@ -664,7 +664,7 @@
   },
   {
    "record_id": "SA-WB-041",
-   "date_sampled": null,
+   "date_sampled": "2026-07-31",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
@@ -675,24 +675,13 @@
   },
   {
    "record_id": "SA-WB-042",
-   "date_sampled": null,
+   "date_sampled": "2026-08-01",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Robe",
-   "locality": "Baudin Rocks Conservation Park",
+   "locality": "Baudin Rocks",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-044",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Coorong",
-   "locality": "Coorong",
-   "common_name": "White-headed Petrel",
-   "scientific_name": "Pterodroma lessonii",
    "is_mammal": false
   },
   {
@@ -701,9 +690,20 @@
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Robe",
-   "locality": "Baudin Rocks Conservation Park",
+   "locality": "Baudin Rocks",
    "common_name": "Silver Gull",
    "scientific_name": "Chroicocephalus novaehollandiae",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-044",
+   "date_sampled": "2026-08-01",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Coorong",
+   "locality": "Coorong",
+   "common_name": "White-headed Petrel",
+   "scientific_name": "Pterodroma lessonii",
    "is_mammal": false
   },
   {
@@ -718,67 +718,12 @@
    "is_mammal": false
   },
   {
-   "record_id": "SA-WB-045",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Kangaroo Island",
-   "locality": "Vivonne Bay",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-046",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Yorke Peninsula",
-   "locality": "Port Vincent",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-047",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Wattle Range",
-   "locality": "Beachport",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
    "record_id": "SA-WB-048",
-   "date_sampled": null,
+   "date_sampled": "2026-08-01",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Wattle Range",
    "locality": "Southend",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-049",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Victor Harbor",
-   "locality": "Pullen Island",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-050",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Port Adelaide Enfield",
-   "locality": "Pelican Point",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
@@ -916,67 +861,56 @@
    "is_mammal": false
   },
   {
-   "record_id": "SA-WB-051",
-   "date_sampled": null,
+   "record_id": "SA-WB-045",
+   "date_sampled": "2026-07-29",
    "jurisdiction": "SA",
    "state": "SA",
-   "lga": "Southern Limestone Coast",
-   "locality": "Port MacDonnell",
+   "lga": "Kangaroo Island",
+   "locality": "Vivonne Bay",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
   },
   {
-   "record_id": "SA-WB-052",
-   "date_sampled": null,
+   "record_id": "SA-WB-046",
+   "date_sampled": "2026-07-31",
    "jurisdiction": "SA",
    "state": "SA",
-   "lga": "Southern Limestone Coast",
-   "locality": "Port MacDonnell",
+   "lga": "Yorke Peninsula",
+   "locality": "Port Vincent",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
   },
   {
-   "record_id": "SA-WB-053",
-   "date_sampled": null,
+   "record_id": "SA-WB-047",
+   "date_sampled": "2026-07-31",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Wattle Range",
-   "locality": "Southend",
-   "common_name": "Silver Gull",
-   "scientific_name": "Chroicocephalus novaehollandiae",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-054",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Kingston (SA)",
-   "locality": "Cape Jaffa",
+   "locality": "Beachport",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
   },
   {
-   "record_id": "SA-WB-055",
-   "date_sampled": null,
+   "record_id": "SA-WB-049",
+   "date_sampled": "2026-08-01",
    "jurisdiction": "SA",
    "state": "SA",
-   "lga": "Southern Limestone Coast",
-   "locality": "Carpenter Rocks",
+   "lga": "Alexandrina",
+   "locality": "Pullen Island",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
   },
   {
-   "record_id": "SA-WB-056",
-   "date_sampled": null,
+   "record_id": "SA-WB-050",
+   "date_sampled": "2026-08-02",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Southern Limestone Coast",
-   "locality": "Port MacDonnell",
+   "locality": "Pelican Point",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
@@ -993,8 +927,85 @@
    "is_mammal": false
   },
   {
+   "record_id": "SA-WB-063",
+   "date_sampled": "2026-08-03",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Alexandrina",
+   "locality": "Port Elliot",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-051",
+   "date_sampled": "2026-07-30",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Southern Limestone Coast",
+   "locality": "Port MacDonnell",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-052",
+   "date_sampled": "2026-07-30",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Southern Limestone Coast",
+   "locality": "Port MacDonnell",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-053",
+   "date_sampled": "2026-07-30",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Wattle Range",
+   "locality": "Southend",
+   "common_name": "Silver Gull",
+   "scientific_name": "Chroicocephalus novaehollandiae",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-054",
+   "date_sampled": "2026-07-30",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Kingston (SA)",
+   "locality": "Cape Jaffa",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-055",
+   "date_sampled": "2026-07-30",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Southern Limestone Coast",
+   "locality": "Carpenter Rocks",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-056",
+   "date_sampled": "2026-07-31",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Southern Limestone Coast",
+   "locality": "Port MacDonnell",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
    "record_id": "SA-WB-058",
-   "date_sampled": null,
+   "date_sampled": "2026-07-31",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Southern Limestone Coast",
@@ -1005,7 +1016,7 @@
   },
   {
    "record_id": "SA-WB-059",
-   "date_sampled": null,
+   "date_sampled": "2026-07-31",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Robe",
@@ -1016,7 +1027,7 @@
   },
   {
    "record_id": "SA-WB-060",
-   "date_sampled": null,
+   "date_sampled": "2026-07-31",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Southern Limestone Coast",
@@ -1027,7 +1038,7 @@
   },
   {
    "record_id": "SA-WB-061",
-   "date_sampled": null,
+   "date_sampled": "2026-08-01",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Wattle Range",
@@ -1038,165 +1049,11 @@
   },
   {
    "record_id": "SA-WB-062",
-   "date_sampled": null,
+   "date_sampled": "2026-08-01",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
    "locality": "Seal Bay",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-063",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Alexandrina",
-   "locality": "Port Elliot",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-064",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Wattle Range",
-   "locality": "Beachport",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-065",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Robe",
-   "locality": "Robe",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-066",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Southern Limestone Coast",
-   "locality": "Port MacDonnell",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-067",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Wattle Range",
-   "locality": "Southend",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-068",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Southern Limestone Coast",
-   "locality": "Port MacDonnell",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-069",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Southern Limestone Coast",
-   "locality": "Port MacDonnell",
-   "common_name": "Silver Gull",
-   "scientific_name": "Chroicocephalus novaehollandiae",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-070",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Robe",
-   "locality": "Robe",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-071",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Robe",
-   "locality": "Robe",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-072",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Southern Limestone Coast",
-   "locality": "Cape Douglas",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-073",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Kangaroo Island",
-   "locality": "Vivonne Bay",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-074",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Kangaroo Island",
-   "locality": "Seal Bay",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-075",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Robe",
-   "locality": "Robe",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-076",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Southern Limestone Coast",
-   "locality": "Eight Mile Creek",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
@@ -1274,6 +1131,17 @@
    "state": "SA",
    "lga": "Kangaroo Island",
    "locality": "Seal Bay",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-118",
+   "date_sampled": "2026-08-06",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Robe",
+   "locality": "Robe",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
@@ -1373,6 +1241,149 @@
    "state": "VIC",
    "lga": "Glenelg",
    "locality": "Nelson",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-064",
+   "date_sampled": "2026-07-30",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Wattle Range",
+   "locality": "Beachport",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-065",
+   "date_sampled": "2026-07-31",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Robe",
+   "locality": "Robe",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-066",
+   "date_sampled": "2026-08-02",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Southern Limestone Coast",
+   "locality": "Port MacDonnell",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-067",
+   "date_sampled": "2026-08-06",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Wattle Range",
+   "locality": "Southend",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-068",
+   "date_sampled": "2026-08-02",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Southern Limestone Coast",
+   "locality": "Port MacDonnell",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-069",
+   "date_sampled": "2026-08-02",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Southern Limestone Coast",
+   "locality": "Port MacDonnell",
+   "common_name": "Silver Gull",
+   "scientific_name": "Chroicocephalus novaehollandiae",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-070",
+   "date_sampled": "2026-08-02",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Robe",
+   "locality": "Robe",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-071",
+   "date_sampled": "2026-08-02",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Robe",
+   "locality": "Robe",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-072",
+   "date_sampled": "2026-08-02",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Southern Limestone Coast",
+   "locality": "Cape Douglas",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-073",
+   "date_sampled": "2026-08-07",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Kangaroo Island",
+   "locality": "Vivonne Bay",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-074",
+   "date_sampled": "2026-08-07",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Kangaroo Island",
+   "locality": "Seal Bay",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-075",
+   "date_sampled": "2026-08-03",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Robe",
+   "locality": "Robe",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-076",
+   "date_sampled": "2026-08-03",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Southern Limestone Coast",
+   "locality": "Eight Mile Creek",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
@@ -1500,7 +1511,7 @@
   },
   {
    "record_id": "SA-WB-085",
-   "date_sampled": null,
+   "date_sampled": "2026-08-04",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Southern Limestone Coast",
@@ -1903,17 +1914,6 @@
    "locality": "Robe",
    "common_name": "Silver Gull",
    "scientific_name": "Chroicocephalus novaehollandiae",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-118",
-   "date_sampled": null,
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Robe",
-   "locality": "Robe",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
    "is_mammal": false
   },
   {
@@ -8338,6 +8338,28 @@
    "locality": "Somerset",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-342",
+   "date_sampled": "2026-11-27",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Tumby Bay",
+   "locality": "Cowleys Beach",
+   "common_name": "Black-faced Cormorant",
+   "scientific_name": "Phalacrocorax fuscescens",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-343",
+   "date_sampled": "2026-11-27",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Tumby Bay",
+   "locality": "Port Neill",
+   "common_name": "Black-faced Cormorant",
+   "scientific_name": "Phalacrocorax fuscescens",
    "is_mammal": false
   }
  ]
