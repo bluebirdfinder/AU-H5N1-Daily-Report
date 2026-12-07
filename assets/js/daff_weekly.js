@@ -1,5 +1,5 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-12-07T03:53:48Z",
+ "fetched_at_utc": "2026-12-07T21:13:53Z",
  "total_events": 759,
  "dated_events": 704,
  "undated_events": 55,
