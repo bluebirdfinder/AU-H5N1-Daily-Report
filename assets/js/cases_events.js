@@ -1,5 +1,5 @@
 window.casesEventsEmbedded = {
-  "generated_at_utc": "2026-12-08T07:57:30Z",
+  "generated_at_utc": "2026-12-08T19:56:13Z",
   "total_events": 760,
   "negative_events": 2450,
   "hotline_reports": 36800,
@@ -17,7 +17,7 @@ window.casesEventsEmbedded = {
     "ACT": 0
   },
   "species_counts": {
-    "Crested Tern": 590,
+    "Crested Tern": 591,
     "Silver Gull": 83,
     "Giant Petrel": 71,
     "Pacific Gull": 4,
