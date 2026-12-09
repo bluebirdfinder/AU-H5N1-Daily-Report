@@ -1,8 +1,8 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-12-08T19:56:38Z",
+ "fetched_at_utc": "2026-12-09T07:18:12Z",
  "total_events": 760,
- "dated_events": 748,
- "undated_events": 12,
+ "dated_events": 750,
+ "undated_events": 10,
  "weeks": [
   {
    "start": "2026-06-15",
@@ -78,12 +78,12 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-08-17",
-   "total": 78,
+   "total": 80,
    "by_state": {
     "TAS": 5,
     "VIC": 28,
     "NSW": 6,
-    "SA": 38,
+    "SA": 40,
     "QLD": 1
    }
   },
@@ -254,9 +254,9 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-08": {
-   "total": 394,
+   "total": 396,
    "by_state": {
-    "SA": 203,
+    "SA": 205,
     "VIC": 143,
     "NSW": 19,
     "TAS": 28,
@@ -331,7 +331,7 @@ window.daffWeeklyEmbedded = {
    },
    "aus": {
     "known_lgas": 128,
-    "recent": 17,
+    "recent": 16,
     "prev": 30
    }
   },

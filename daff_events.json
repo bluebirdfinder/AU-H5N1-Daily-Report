@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-08T19:56:38Z",
+ "fetched_at_utc": "2026-12-09T07:18:12Z",
  "source": "https://www.agriculture.gov.au/sites/default/files/documents/H5_bird_flu_events.xlsx",
  "total_events": 760,
  "events_by_state": {
@@ -4063,22 +4063,22 @@
   },
   {
    "record_id": "SA-WB-214",
-   "date_sampled": null,
+   "date_sampled": "2026-08-19",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
-   "locality": "South Page",
+   "locality": "The Pages",
    "common_name": "Silver Gull",
    "scientific_name": "Chroicocephalus novaehollandiae",
    "is_mammal": false
   },
   {
    "record_id": "SA-WB-215",
-   "date_sampled": null,
+   "date_sampled": "2026-08-19",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
-   "locality": "South Page",
+   "locality": "The Pages",
    "common_name": "Little Penguin",
    "scientific_name": "Eudyptula minor",
    "is_mammal": false
