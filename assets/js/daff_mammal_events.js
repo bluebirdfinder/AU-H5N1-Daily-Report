@@ -1,6 +1,6 @@
 window.daffMammalEmbedded = {
-  "fetched_at_utc": "2026-12-09T22:58:33Z",
-  "total_events": 760,
+  "fetched_at_utc": "2026-12-10T10:57:02Z",
+  "total_events": 761,
   "mammal_events": 23,
   "by_state": {
     "SA": 12,
@@ -10,8 +10,7 @@ window.daffMammalEmbedded = {
   "by_species": {
     "Long-nosed fur seal": 4,
     "Red Fox": 5,
-    "Common Bottlenose Dolphin": 1,
-    "Common Dolphin": 5,
+    "Common Dolphin": 6,
     "Australian sea lion": 3,
     "Dolphins": 2,
     "Australian fur seal": 2,

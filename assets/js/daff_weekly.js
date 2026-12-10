@@ -1,8 +1,8 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-12-09T22:58:33Z",
- "total_events": 760,
- "dated_events": 750,
- "undated_events": 10,
+ "fetched_at_utc": "2026-12-10T10:57:02Z",
+ "total_events": 761,
+ "dated_events": 759,
+ "undated_events": 2,
  "weeks": [
   {
    "start": "2026-06-15",
@@ -59,9 +59,9 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-08-03",
-   "total": 95,
+   "total": 96,
    "by_state": {
-    "SA": 78,
+    "SA": 79,
     "VIC": 15,
     "NSW": 2
    }
@@ -78,22 +78,22 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-08-17",
-   "total": 80,
+   "total": 85,
    "by_state": {
     "TAS": 5,
     "VIC": 28,
     "NSW": 6,
-    "SA": 40,
+    "SA": 45,
     "QLD": 1
    }
   },
   {
    "start": "2026-08-24",
-   "total": 92,
+   "total": 94,
    "by_state": {
     "VIC": 42,
     "TAS": 17,
-    "SA": 28,
+    "SA": 30,
     "NSW": 5
    }
   },
@@ -222,9 +222,10 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-11-30",
-   "total": 1,
+   "total": 2,
    "by_state": {
-    "VIC": 1
+    "VIC": 1,
+    "SA": 1
    }
   },
   {
@@ -254,9 +255,9 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-08": {
-   "total": 396,
+   "total": 404,
    "by_state": {
-    "SA": 205,
+    "SA": 213,
     "VIC": 143,
     "NSW": 19,
     "TAS": 28,
@@ -292,9 +293,10 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-12": {
-   "total": 1,
+   "total": 2,
    "by_state": {
-    "VIC": 1
+    "VIC": 1,
+    "SA": 1
    }
   }
  },
@@ -331,8 +333,8 @@ window.daffWeeklyEmbedded = {
    },
    "aus": {
     "known_lgas": 128,
-    "recent": 16,
-    "prev": 30
+    "recent": 17,
+    "prev": 29
    }
   },
   "nsw_lga_last": [
@@ -394,10 +396,10 @@ window.daffWeeklyEmbedded = {
   "Giant Petrel": 18,
   "Pacific Gull": 22,
   "Brown Skua": 4,
-  "Cormorant": 30,
+  "Cormorant": 31,
   "Little Penguin": 16,
   "Falcon & Other": 96
  },
- "bird_events": 737,
+ "bird_events": 738,
  "mammal_events": 23
 };

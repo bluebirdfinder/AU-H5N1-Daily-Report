@@ -1,6 +1,6 @@
 window.alaBirdDataEmbedded = {
-  "fetched_at_utc": "2026-12-09T22:59:01Z",
-  "fetched_at_taipei": "2026-12-10 06:59:01",
+  "fetched_at_utc": "2026-12-10T10:57:32Z",
+  "fetched_at_taipei": "2026-12-10 18:57:32",
   "source": "Atlas of Living Australia (Biocache API)",
   "available": true,
   "unavailable_reason": "",
@@ -386,8 +386,8 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Grey Teal",
-      "scientificName": "Anas (Nettion) gracilis",
+      "commonName": "Pacific Black Duck",
+      "scientificName": "Anas (Anas) superciliosa",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -396,8 +396,8 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Pacific Black Duck",
-      "scientificName": "Anas (Anas) superciliosa",
+      "commonName": "Grey Teal",
+      "scientificName": "Anas (Nettion) gracilis",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",

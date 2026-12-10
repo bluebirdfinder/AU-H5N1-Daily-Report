@@ -1,10 +1,10 @@
 {
- "fetched_at_utc": "2026-12-09T22:58:33Z",
+ "fetched_at_utc": "2026-12-10T10:57:02Z",
  "source": "https://www.agriculture.gov.au/sites/default/files/documents/H5_bird_flu_events.xlsx",
- "total_events": 760,
+ "total_events": 761,
  "events_by_state": {
   "WA": 10,
-  "SA": 354,
+  "SA": 355,
   "NSW": 88,
   "QLD": 2,
   "VIC": 251,
@@ -1050,17 +1050,6 @@
   {
    "record_id": "SA-WB-062",
    "date_sampled": "2026-08-01",
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Kangaroo Island",
-   "locality": "Seal Bay",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-083",
-   "date_sampled": null,
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
@@ -3561,7 +3550,7 @@
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
-   "locality": "North Page",
+   "locality": "The Pages",
    "common_name": "Long-nosed fur seal",
    "scientific_name": "Arctocephalus forsteri",
    "is_mammal": true
@@ -3814,7 +3803,7 @@
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Lower Eyre",
-   "locality": "Liguanea Island",
+   "locality": "Sleaford Islands",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
@@ -3832,7 +3821,7 @@
   },
   {
    "record_id": "SA-WB-200",
-   "date_sampled": "2026-08-20",
+   "date_sampled": "2026-08-18",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Lower Eyre",
@@ -3858,7 +3847,7 @@
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Lower Eyre",
-   "locality": "Curta Rocks",
+   "locality": "Liguanea Island",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
@@ -4019,7 +4008,7 @@
   },
   {
    "record_id": "SA-WB-210",
-   "date_sampled": null,
+   "date_sampled": "2026-08-18",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Tumby Bay",
@@ -4041,7 +4030,7 @@
   },
   {
    "record_id": "SA-WB-212",
-   "date_sampled": null,
+   "date_sampled": "2026-08-19",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Yorke Peninsula",
@@ -4052,11 +4041,11 @@
   },
   {
    "record_id": "SA-WB-213",
-   "date_sampled": null,
+   "date_sampled": "2026-08-19",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
-   "locality": "South Page",
+   "locality": "The Pages",
    "common_name": "Pacific Gull",
    "scientific_name": "Larus pacificus",
    "is_mammal": false
@@ -4173,7 +4162,7 @@
   },
   {
    "record_id": "SA-WB-224",
-   "date_sampled": null,
+   "date_sampled": "2026-08-20",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Coorong",
@@ -4184,7 +4173,7 @@
   },
   {
    "record_id": "SA-WB-225",
-   "date_sampled": null,
+   "date_sampled": "2026-08-20",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Coorong",
@@ -4349,7 +4338,7 @@
   },
   {
    "record_id": "SA-WB-240",
-   "date_sampled": null,
+   "date_sampled": "2026-08-24",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Kangaroo Island",
@@ -4415,13 +4404,13 @@
   },
   {
    "record_id": "SA-WM-003",
-   "date_sampled": null,
+   "date_sampled": "2026-08-26",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Alexandrina",
    "locality": "Goolwa Beach",
-   "common_name": "Common Bottlenose Dolphin",
-   "scientific_name": "Tursiops truncatus",
+   "common_name": "Common Dolphin",
+   "scientific_name": "Delphinus delphis",
    "is_mammal": true
   },
   {
@@ -5547,6 +5536,17 @@
    "is_mammal": true
   },
   {
+   "record_id": "SA-WB-083",
+   "date_sampled": "2026-08-04",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Kangaroo Island",
+   "locality": "Seal Bay",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
    "record_id": "SA-WB-275",
    "date_sampled": "2026-09-06",
    "jurisdiction": "SA",
@@ -5767,6 +5767,50 @@
    "is_mammal": false
   },
   {
+   "record_id": "SA-WB-280",
+   "date_sampled": "2026-09-08",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Victor Harbor",
+   "locality": "McCracken",
+   "common_name": "Brown Skua",
+   "scientific_name": "Stercorarius antarcticus",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-281",
+   "date_sampled": "2026-09-10",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Onkaparinga",
+   "locality": "Port Noarlunga",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-282",
+   "date_sampled": "2026-09-10",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Victor Harbor",
+   "locality": "Victor Harbor",
+   "common_name": "Little Penguin",
+   "scientific_name": "Eudyptula minor",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WM-006",
+   "date_sampled": "2026-09-11",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Kangaroo Island",
+   "locality": "Seal Bay",
+   "common_name": "Australian sea lion",
+   "scientific_name": "Neophoca cinerea",
+   "is_mammal": true
+  },
+  {
    "record_id": "NSW-WB-026",
    "date_sampled": "2026-09-09",
    "jurisdiction": "NSW",
@@ -5844,39 +5888,6 @@
    "is_mammal": false
   },
   {
-   "record_id": "SA-WB-280",
-   "date_sampled": "2026-09-08",
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Victor Harbor",
-   "locality": "McCracken",
-   "common_name": "Brown Skua",
-   "scientific_name": "Stercorarius antarcticus",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-281",
-   "date_sampled": "2026-09-10",
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Onkaparinga",
-   "locality": "Port Noarlunga South",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-282",
-   "date_sampled": "2026-09-10",
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Victor Harbor",
-   "locality": "Victor Harbor",
-   "common_name": "Little Penguin",
-   "scientific_name": "Eudyptula minor",
-   "is_mammal": false
-  },
-  {
    "record_id": "SA-WB-283",
    "date_sampled": "2026-09-10",
    "jurisdiction": "SA",
@@ -5926,21 +5937,10 @@
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Onkaparinga",
-   "locality": "Port Noarlunga South",
+   "locality": "Port Noarlunga",
    "common_name": "Silver Gull",
    "scientific_name": "Chroicocephalus novaehollandiae",
    "is_mammal": false
-  },
-  {
-   "record_id": "SA-WM-006",
-   "date_sampled": "2026-09-11",
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Kangaroo Island",
-   "locality": "Seal Bay",
-   "common_name": "Australian sea lion",
-   "scientific_name": "Neophoca cinerea",
-   "is_mammal": true
   },
   {
    "record_id": "TAS-WB-037",
@@ -8371,6 +8371,17 @@
    "locality": "Golden Beach",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-344",
+   "date_sampled": "2026-12-03",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Cleve",
+   "locality": "Arno Bay",
+   "common_name": "Black-faced Cormorant",
+   "scientific_name": "Phalacrocorax fuscescens",
    "is_mammal": false
   }
  ]
