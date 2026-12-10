@@ -248,3 +248,11 @@
 - **讀不到（不是白名單問題）**：`www.dpird.nsw.gov.au` 與 `agriculture.vic.gov.au` 回 HTTP 403，內容是 Cloudflare 的「Just a moment...」驗證頁，是網站自己的機器人防護；這兩個站過去只有 GitHub runner（curl_cffi／Playwright）讀得到。**之後看到 403 先看回應內文是不是 Cloudflare 驗證頁，不要先假設是白名單沒設好。**
 - 「允許套件管理工具」未勾選：本專案的抓取與編譯在 GitHub runner 跑，沙盒用不到。
 - **NSW 圈養建議到期檢查**：建議 2026-11-28 到期，已排 11/29 提醒；沙盒可直接讀 extensionaus 的新一期通報，不必等使用者貼。維州與 DPIRD 新聞稿原文仍需使用者貼上或讓 runner 讀取。
+
+## 2026-12-10：排程 log 驗證、NSW 官方儀表板 LGA 變化、QLD 網址與 Gemini 冷卻
+
+- **log 驗證通過（run 48425518436，12/9）**：`[NSW PowerBI 對帳]` Power BI 加總 88＝頁面文字 88＝DAFF xlsx 88，差距 0；`[NSW PowerBI 首次通報日]` 欄位對應正確（Mid-Coast 6/28 最早）；`[濱鳥週觀測數]` GBIF／ALA 皆 multi 模式、今年 24/24 週取得（GBIF 有 1 次連線逾時，不影響）；ALA 100 筆；`daff_events.json` 760＝`cases_events.json` Confirmed 760。
+- **⚠️ 新發現：NSW 官方儀表板「無 LGA」由 10 月的 4 起增為 36 起**（88 起中）。同時 Power BI 的 Bega Valley 14、Eurobodalla 9，而 DAFF 逐筆檔仍是各 16；總數一致。推測 NSW 端把部分事件不再歸 LGA（原因未知，未驗證）。**因此各 LGA 的新增／已知地區判讀以 DAFF 逐筆檔為準，不要用 Power BI 的 LGA 數。** DAFF 逐筆檔 NSW 88 起中，Central West（Blayney 周邊）LGA 沒有紀錄。
+- **Gemini 週報文字生成 12/9 連續 429 全滅**（Vision 讀數字同次成功）。備援清單本來就是同一模型兩次，已加「與主力同名時先冷卻 30 秒」；仍不猜新模型名。
+- **QLD 來源網址 404（舊網址已搬家）**：改為 `…/agriculture/alerts/avian-influenza/current-situation`（搜尋結果所得，沙盒連不到，**未實測**）。該頁稱 QLD 自 2026-08-25 無新檢出。頁尾與文案中的兩個 QLD 連結仍是舊網址，未改（待確認新網址可用）。
+
