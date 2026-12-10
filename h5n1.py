@@ -551,6 +551,10 @@ def call_gemini_api_with_retry(payload, params, headers, timeout=35):
     ]
     
     for model_index, model_name in enumerate(models, 1):
+        if model_index > 1 and models[model_index - 2] == model_name:
+            # 備援與主力是同一個模型：前一輪剛被限流(429)，立刻重打只會再被擋，先冷卻再試
+            print(f"[Gemini API 冷卻] 備援模型與主力相同，先等待 30 秒讓限流額度恢復...")
+            time.sleep(30)
         api_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
         role_label = "Primary 主力模型" if model_index == 1 else f"Fallback {model_index - 1} 備援模型"
         print(f"[Gemini API 啟動] 開始呼叫 {role_label}: '{model_name}'")
@@ -1009,7 +1013,7 @@ def fetch_daff_updates():
         "WA": "https://www.wa.gov.au/organisation/department-of-primary-industries-and-regional-development/avian-influenza",
         "VIC": "https://agriculture.vic.gov.au/biosecurity/animal-diseases/poultry-diseases/H5N1-avian-influenza-H5-bird-flu",
         "TAS": "https://nre.tas.gov.au/biosecurity-tasmania/animal-biosecurity/animal-health/poultry-and-pigeons/bird-flu",
-        "QLD": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/animal/health-diseases/disorders/avian-influenza",
+        "QLD": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/alerts/avian-influenza/current-situation",
     }
     
     google_rss_url = "https://news.google.com/rss/search?q=avian+influenza+Australia&hl=en-AU&gl=AU&ceid=AU:en"

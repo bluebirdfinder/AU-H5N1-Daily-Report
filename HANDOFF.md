@@ -1,4 +1,4 @@
-# HANDOFF.md — 唯一現況檔（交接只覆寫這份；最後更新 2026-12-01）
+# HANDOFF.md — 唯一現況檔（交接只覆寫這份；最後更新 2026-12-10）
 
 新視窗開場只讀：`CLAUDE.md`（規則與資料陷阱）＋本檔。已完成的紀錄在 `task.md`／`CHANGELOG.md`／`walkthrough.md`，不在這裡。
 
@@ -21,14 +21,14 @@ assets/js/policy_status.js ＝ 首頁政策卡與風險站共用的政策資料�
 ### 等使用者
 | 事項 | 說明 |
 |---|---|
-| **NSW 圈養建議（原定 11/28 到期）** | 11/30 查核：extensionaus 最新一期仍是 10/27，無新公告。已排 12/2 檢查；使用者有新公告會貼原文。有原文才更新 `policy_status.js` NSW 項目＋`report_template*.html` 備援文字（`asof` 同步、來源層級寫清楚、分數不動） |
+| **NSW 圈養建議（原定 11/28 到期）** | 11/30、12/2、12/4、12/10 查核：extensionaus 最新一期仍是 10/27，無新公告；使用者有新公告會貼原文。有原文才更新 `policy_status.js` NSW 項目＋`report_template*.html` 備援文字（`asof` 同步、來源層級寫清楚、分數不動） |
 | 需要使用者貼原文的網站 | `agriculture.vic.gov.au`、`www.dpird.nsw.gov.au` 被 Cloudflare 驗證頁擋，沙盒讀不到（`extensionaus.com.au` 讀得到） |
 | 人工決定 | `assets/js/purina_auth.js` 密碼門只是視覺遮罩（repo 是 public）；風險站手寫「流行病學推演」線重新校準；NSW 看板門檻值；iNaturalist 死亡標註是否接入（只能當資料看板、需顯示樣本數）；Movebank 即時航跡需向 3 個 EAAF 研究擁有者申請授權 |
 
 ### 可直接做
 | 事項 | 說明 |
 |---|---|
-| 讀排程 log 驗證（**未確認**） | `[NSW PowerBI 首次通報日]`／`[NSW PowerBI 對帳]`（11/24 欄位對應修正，應為 NSW 86 左右）；`[濱鳥週觀測數 ...]`（改只算 iNaturalist 後 ALA 欄位名是否命中） |
+| 昆士蘭政策頁網址（**未確認**） | 12/10 已把 `h5n1.py` 的 QLD 來源改為 `…/agriculture/alerts/avian-influenza/current-situation`（搜尋找到、沙盒連不到無法實抓）。下次排程後讀 log：QLD 那行不應再是 404 |
 
 ### 長期未解
 - 抽驗強度沒有可靠數據：數字下降不可解讀為疫情趨緩。
