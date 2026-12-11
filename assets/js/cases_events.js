@@ -1,10 +1,10 @@
 window.casesEventsEmbedded = {
-  "generated_at_utc": "2026-12-11T00:54:56Z",
+  "generated_at_utc": "2026-12-11T11:51:35Z",
   "total_events": 761,
   "negative_events": 2450,
-  "hotline_reports": 36800,
+  "hotline_reports": 84182,
   "negative_events_live": false,
-  "hotline_reports_live": false,
+  "hotline_reports_live": true,
   "events_by_state": {
     "JBT": 1,
     "WA": 10,

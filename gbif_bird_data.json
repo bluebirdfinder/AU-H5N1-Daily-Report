@@ -1,9 +1,9 @@
 {
-  "fetched_at_utc": "2026-12-11T00:56:32Z",
-  "fetched_at_taipei": "2026-12-11 08:56:32",
+  "fetched_at_utc": "2026-12-11T11:53:20Z",
+  "fetched_at_taipei": "2026-12-11 19:53:20",
   "source": "GBIF Global Biodiversity Information Facility (Excluding eBird duplicates)",
   "purpose": "Complement citizen science with scientific research, marine survey transects, and museum records",
-  "records_count": 426,
+  "records_count": 436,
   "records": [
     {
       "scientificName": "Thalasseus bergii",
@@ -820,6 +820,17 @@
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
+      "scientificName": "Macronectes halli",
+      "commonName": "Macronectes halli",
+      "lat": -54.5641,
+      "lng": 158.9194,
+      "eventDate": "2026-11-28",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
       "scientificName": "Puffinus tenuirostris",
       "commonName": "Short-tailed Shearwater",
       "lat": -38.3928,
@@ -1045,6 +1056,39 @@
       "lat": -37.4899,
       "lng": 140.0653,
       "eventDate": "2026-11-06",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus tenuirostris",
+      "commonName": "Ardenna tenuirostris",
+      "lat": -38.5272,
+      "lng": 145.1752,
+      "eventDate": "2026-11-25",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus tenuirostris",
+      "commonName": "Ardenna tenuirostris",
+      "lat": -43.2703,
+      "lng": 147.3487,
+      "eventDate": "2026-11-24",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus tenuirostris",
+      "commonName": "Ardenna tenuirostris",
+      "lat": -38.5443,
+      "lng": 145.1949,
+      "eventDate": "2026-11-25",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -1513,6 +1557,28 @@
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
+      "scientificName": "Puffinus carneipes",
+      "commonName": "Ardenna carneipes",
+      "lat": -38.5848,
+      "lng": 145.0974,
+      "eventDate": "2026-11-25",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus carneipes",
+      "commonName": "Ardenna carneipes",
+      "lat": -34.1613,
+      "lng": 122.0779,
+      "eventDate": "2026-11-28",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
       "scientificName": "Puffinus huttoni",
       "commonName": "Puffinus huttoni",
       "lat": -33.7544,
@@ -1551,6 +1617,39 @@
       "lat": -34.0045,
       "lng": 152.2267,
       "eventDate": "2026-09-29",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Stercorarius antarcticus",
+      "commonName": "Stercorarius antarcticus",
+      "lat": -54.5641,
+      "lng": 158.9167,
+      "eventDate": "2026-11-28",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Stercorarius antarcticus",
+      "commonName": "Stercorarius antarcticus",
+      "lat": -54.564,
+      "lng": 158.9168,
+      "eventDate": "2026-11-29",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Stercorarius antarcticus",
+      "commonName": "Stercorarius antarcticus",
+      "lat": -54.5639,
+      "lng": 158.9195,
+      "eventDate": "2026-11-28",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -2244,6 +2343,17 @@
       "lat": -34.0156,
       "lng": 151.1257,
       "eventDate": "2026-10-19",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Calidris canutus",
+      "commonName": "Calidris canutus",
+      "lat": -27.0477,
+      "lng": 153.109,
+      "eventDate": "2026-10-04",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -4067,9 +4177,9 @@
     {
       "scientificName": "Calidris ferruginea",
       "commonName": "Calidris ferruginea",
-      "lat": -34.8585,
-      "lng": 150.744,
-      "eventDate": "2026-11-01",
+      "lat": -27.4239,
+      "lng": 153.1697,
+      "eventDate": "2026-10-17",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -4078,9 +4188,9 @@
     {
       "scientificName": "Calidris ferruginea",
       "commonName": "Calidris ferruginea",
-      "lat": -32.8822,
-      "lng": 151.7918,
-      "eventDate": "2026-11-10",
+      "lat": -34.8585,
+      "lng": 150.744,
+      "eventDate": "2026-11-01",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
