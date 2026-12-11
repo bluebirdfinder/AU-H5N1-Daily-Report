@@ -1,10 +1,10 @@
 window.alaBirdDataEmbedded = {
-  "fetched_at_utc": "2026-12-10T13:04:38Z",
-  "fetched_at_taipei": "2026-12-10 21:04:38",
+  "fetched_at_utc": "2026-12-11T00:56:15Z",
+  "fetched_at_taipei": "2026-12-11 08:56:15",
   "source": "Atlas of Living Australia (Biocache API)",
   "available": true,
   "unavailable_reason": "",
-  "total_matched_in_ala": 19090297,
+  "total_matched_in_ala": 19090328,
   "sample_records_count": 100,
   "state_counts": {
     "South Australia": 51,
@@ -16,6 +16,16 @@ window.alaBirdDataEmbedded = {
   },
   "observations": [
     {
+      "commonName": "Red-kneed Dotterel",
+      "scientificName": "Erythrogonys cinctus",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
       "commonName": "Hardhead",
       "scientificName": "Aythya (Nyroca) australis",
       "lat": -34.834554,
@@ -26,48 +36,8 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Chestnut Teal",
-      "scientificName": "Anas (Nettion) castanea",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Pacific Black Duck",
-      "scientificName": "Anas (Anas) superciliosa",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Grey Teal",
-      "scientificName": "Anas (Nettion) gracilis",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Grey Teal",
-      "scientificName": "Anas (Nettion) gracilis",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Black Swan",
-      "scientificName": "Cygnus atratus",
+      "commonName": "Hoary-headed Grebe",
+      "scientificName": "Poliocephalus poliocephalus",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -86,8 +56,8 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Pacific Black Duck",
-      "scientificName": "Anas (Anas) superciliosa",
+      "commonName": "Common Mallard",
+      "scientificName": "Anas (Anas) platyrhynchos",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -116,8 +86,48 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Common Mallard",
-      "scientificName": "Anas (Anas) platyrhynchos",
+      "commonName": "Black Swan",
+      "scientificName": "Cygnus atratus",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Pacific Black Duck",
+      "scientificName": "Anas (Anas) superciliosa",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Pacific Black Duck",
+      "scientificName": "Anas (Anas) superciliosa",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Chestnut Teal",
+      "scientificName": "Anas (Nettion) castanea",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Grey Teal",
+      "scientificName": "Anas (Nettion) gracilis",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -136,18 +146,8 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Hoary-headed Grebe",
-      "scientificName": "Poliocephalus poliocephalus",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Red-kneed Dotterel",
-      "scientificName": "Erythrogonys cinctus",
+      "commonName": "Grey Teal",
+      "scientificName": "Anas (Nettion) gracilis",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -176,6 +176,16 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
+      "commonName": "Grey Teal",
+      "scientificName": "Anas (Nettion) gracilis",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
       "commonName": "Great Egret",
       "scientificName": "Ardea alba modesta",
       "lat": -34.834554,
@@ -186,8 +196,18 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Grey Teal",
-      "scientificName": "Anas (Nettion) gracilis",
+      "commonName": "Hoary-headed Grebe",
+      "scientificName": "Poliocephalus poliocephalus",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Hoary-headed Grebe",
+      "scientificName": "Poliocephalus poliocephalus",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -208,16 +228,6 @@ window.alaBirdDataEmbedded = {
     {
       "commonName": "Grey Teal",
       "scientificName": "Anas (Nettion) gracilis",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Hoary-headed Grebe",
-      "scientificName": "Poliocephalus poliocephalus",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -246,8 +256,18 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Hoary-headed Grebe",
-      "scientificName": "Poliocephalus poliocephalus",
+      "commonName": "Pacific Black Duck",
+      "scientificName": "Anas (Anas) superciliosa",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Pacific Black Duck",
+      "scientificName": "Anas (Anas) superciliosa",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -266,8 +286,28 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
+      "commonName": "Chestnut Teal",
+      "scientificName": "Anas (Nettion) castanea",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
       "commonName": "Grey Teal",
       "scientificName": "Anas (Nettion) gracilis",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Chestnut Teal",
+      "scientificName": "Anas (Nettion) castanea",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -286,46 +326,6 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Pacific Black Duck",
-      "scientificName": "Anas (Anas) superciliosa",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Grey Teal",
-      "scientificName": "Anas (Nettion) gracilis",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Chestnut Teal",
-      "scientificName": "Anas (Nettion) castanea",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Pacific Black Duck",
-      "scientificName": "Anas (Anas) superciliosa",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
       "commonName": "Black Swan",
       "scientificName": "Cygnus atratus",
       "lat": -34.834554,
@@ -336,8 +336,8 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
-      "commonName": "Chestnut Teal",
-      "scientificName": "Anas (Nettion) castanea",
+      "commonName": "Grey Teal",
+      "scientificName": "Anas (Nettion) gracilis",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
@@ -376,6 +376,16 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
+      "commonName": "Hoary-headed Grebe",
+      "scientificName": "Poliocephalus poliocephalus",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
       "commonName": "Hardhead",
       "scientificName": "Aythya (Nyroca) australis",
       "lat": -34.834554,
@@ -386,28 +396,18 @@ window.alaBirdDataEmbedded = {
       "individualCount": 1
     },
     {
+      "commonName": "Hoary-headed Grebe",
+      "scientificName": "Poliocephalus poliocephalus",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
       "commonName": "Grey Teal",
       "scientificName": "Anas (Nettion) gracilis",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Hoary-headed Grebe",
-      "scientificName": "Poliocephalus poliocephalus",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Hoary-headed Grebe",
-      "scientificName": "Poliocephalus poliocephalus",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
