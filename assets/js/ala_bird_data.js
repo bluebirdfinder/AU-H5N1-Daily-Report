@@ -1,6 +1,6 @@
 window.alaBirdDataEmbedded = {
-  "fetched_at_utc": "2026-12-12T12:03:42Z",
-  "fetched_at_taipei": "2026-12-12 20:03:42",
+  "fetched_at_utc": "2026-12-12T23:33:57Z",
+  "fetched_at_taipei": "2026-12-13 07:33:57",
   "source": "Atlas of Living Australia (Biocache API)",
   "available": true,
   "unavailable_reason": "",
@@ -15,6 +15,56 @@ window.alaBirdDataEmbedded = {
     "Australian Capital Territory": 1
   },
   "observations": [
+    {
+      "commonName": "Pacific Black Duck",
+      "scientificName": "Anas (Anas) superciliosa",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Chestnut Teal",
+      "scientificName": "Anas (Nettion) castanea",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Grey Teal",
+      "scientificName": "Anas (Nettion) gracilis",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Hardhead",
+      "scientificName": "Aythya (Nyroca) australis",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
+    {
+      "commonName": "Grey Teal",
+      "scientificName": "Anas (Nettion) gracilis",
+      "lat": -34.834554,
+      "lng": 138.520045,
+      "obsDate": "2026-12-04 13:30 UTC",
+      "state": "South Australia",
+      "dataResource": "PAE Bird Monitoring Project",
+      "individualCount": 1
+    },
     {
       "commonName": "Red-kneed Dotterel",
       "scientificName": "Erythrogonys cinctus",
@@ -98,56 +148,6 @@ window.alaBirdDataEmbedded = {
     {
       "commonName": "Pacific Black Duck",
       "scientificName": "Anas (Anas) superciliosa",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Pacific Black Duck",
-      "scientificName": "Anas (Anas) superciliosa",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Chestnut Teal",
-      "scientificName": "Anas (Nettion) castanea",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Grey Teal",
-      "scientificName": "Anas (Nettion) gracilis",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Hardhead",
-      "scientificName": "Aythya (Nyroca) australis",
-      "lat": -34.834554,
-      "lng": 138.520045,
-      "obsDate": "2026-12-04 13:30 UTC",
-      "state": "South Australia",
-      "dataResource": "PAE Bird Monitoring Project",
-      "individualCount": 1
-    },
-    {
-      "commonName": "Grey Teal",
-      "scientificName": "Anas (Nettion) gracilis",
       "lat": -34.834554,
       "lng": 138.520045,
       "obsDate": "2026-12-04 13:30 UTC",
