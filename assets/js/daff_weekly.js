@@ -1,5 +1,5 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-12-12T23:33:28Z",
+ "fetched_at_utc": "2026-12-13T09:51:52Z",
  "total_events": 761,
  "dated_events": 759,
  "undated_events": 2,
@@ -334,7 +334,7 @@ window.daffWeeklyEmbedded = {
    "aus": {
     "known_lgas": 128,
     "recent": 17,
-    "prev": 27
+    "prev": 24
    }
   },
   "nsw_lga_last": [
