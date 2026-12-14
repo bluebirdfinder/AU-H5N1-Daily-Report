@@ -1,13 +1,13 @@
 {
- "fetched_at_utc": "2026-12-13T09:51:52Z",
+ "fetched_at_utc": "2026-12-14T10:21:42Z",
  "source": "https://www.agriculture.gov.au/sites/default/files/documents/H5_bird_flu_events.xlsx",
- "total_events": 761,
+ "total_events": 762,
  "events_by_state": {
   "WA": 10,
   "SA": 355,
   "NSW": 88,
   "QLD": 2,
-  "VIC": 251,
+  "VIC": 252,
   "TAS": 54,
   "JBT": 1
  },
@@ -396,6 +396,17 @@
    "locality": "Southend",
    "common_name": "Silver Gull",
    "scientific_name": "Chroicocephalus novaehollandiae",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-167",
+   "date_sampled": "2026-07-27",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Robe",
+   "locality": "Robe",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
    "is_mammal": false
   },
   {
@@ -917,7 +928,7 @@
   },
   {
    "record_id": "SA-WB-057",
-   "date_sampled": null,
+   "date_sampled": "2026-07-30",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Wattle Range",
@@ -2585,17 +2596,6 @@
    "locality": "Carpenter Rocks",
    "common_name": "Silver Gull",
    "scientific_name": "Chroicocephalus novaehollandiae",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-167",
-   "date_sampled": "2026-07-27",
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Robe",
-   "locality": "Robe",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
    "is_mammal": false
   },
   {
@@ -7209,7 +7209,7 @@
   },
   {
    "record_id": "SA-WB-312",
-   "date_sampled": "2026-09-24",
+   "date_sampled": "2026-09-25",
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Coorong",
@@ -7516,6 +7516,28 @@
    "is_mammal": false
   },
   {
+   "record_id": "SA-WB-317",
+   "date_sampled": "2026-10-01",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Ceduna",
+   "locality": "Ceduna",
+   "common_name": "Fluttering Shearwater",
+   "scientific_name": "Puffinus gavia",
+   "is_mammal": false
+  },
+  {
+   "record_id": "SA-WB-318",
+   "date_sampled": "2026-10-01",
+   "jurisdiction": "SA",
+   "state": "SA",
+   "lga": "Port Lincoln",
+   "locality": "Port Lincoln",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
    "record_id": "VIC-WB-221",
    "date_sampled": "2026-09-30",
    "jurisdiction": "VIC",
@@ -7555,28 +7577,6 @@
    "state": "VIC",
    "lga": "East Gippsland",
    "locality": "Metung",
-   "common_name": "Greater Crested Tern",
-   "scientific_name": "Thalasseus bergii",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-317",
-   "date_sampled": "2026-10-01",
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Ceduna",
-   "locality": "Ceduna",
-   "common_name": "Fluttering Shearwater",
-   "scientific_name": "Puffinus gavia",
-   "is_mammal": false
-  },
-  {
-   "record_id": "SA-WB-318",
-   "date_sampled": "2026-10-01",
-   "jurisdiction": "SA",
-   "state": "SA",
-   "lga": "Port Lincoln",
-   "locality": "Port Lincoln",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
@@ -7696,7 +7696,7 @@
    "date_sampled": "2026-10-06",
    "jurisdiction": "SA",
    "state": "SA",
-   "lga": "West Torrens",
+   "lga": "Port Adelaide Enfield",
    "locality": "Regency Park",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
@@ -8115,7 +8115,7 @@
    "jurisdiction": "SA",
    "state": "SA",
    "lga": "Torrens Island (Uninc)",
-   "locality": "Bird Island",
+   "locality": "Toeens Island",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
    "is_mammal": false
@@ -8290,7 +8290,7 @@
    "date_sampled": "2026-11-18",
    "jurisdiction": "VIC",
    "state": "VIC",
-   "lga": "Bayside (Vic.)",
+   "lga": "Lower Eyre",
    "locality": "Beaumaris",
    "common_name": "Arctic Jaeger",
    "scientific_name": "Stercorarius parasiticus",
@@ -8382,6 +8382,17 @@
    "locality": "Arno Bay",
    "common_name": "Black-faced Cormorant",
    "scientific_name": "Phalacrocorax fuscescens",
+   "is_mammal": false
+  },
+  {
+   "record_id": "VIC-WB-242",
+   "date_sampled": "2026-12-08",
+   "jurisdiction": "VIC",
+   "state": "VIC",
+   "lga": "Melbourne",
+   "locality": "Port Melbourne",
+   "common_name": "Greater Crested Tern",
+   "scientific_name": "Thalasseus bergii",
    "is_mammal": false
   }
  ]

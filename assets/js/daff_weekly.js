@@ -1,8 +1,8 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-12-13T09:51:52Z",
- "total_events": 761,
- "dated_events": 759,
- "undated_events": 2,
+ "fetched_at_utc": "2026-12-14T10:21:42Z",
+ "total_events": 762,
+ "dated_events": 761,
+ "undated_events": 1,
  "weeks": [
   {
    "start": "2026-06-15",
@@ -51,9 +51,9 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-07-27",
-   "total": 85,
+   "total": 86,
    "by_state": {
-    "SA": 56,
+    "SA": 57,
     "VIC": 29
    }
   },
@@ -230,11 +230,18 @@ window.daffWeeklyEmbedded = {
   },
   {
    "start": "2026-12-07",
+   "total": 1,
+   "by_state": {
+    "VIC": 1
+   }
+  },
+  {
+   "start": "2026-12-14",
    "total": 0,
    "by_state": {}
   }
  ],
- "incomplete_from": "2026-11-30",
+ "incomplete_from": "2026-12-07",
  "monthly": {
   "2026-06": {
    "total": 7,
@@ -245,9 +252,9 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-07": {
-   "total": 72,
+   "total": 73,
    "by_state": {
-    "SA": 55,
+    "SA": 56,
     "WA": 5,
     "NSW": 1,
     "QLD": 1,
@@ -293,9 +300,9 @@ window.daffWeeklyEmbedded = {
    }
   },
   "2026-12": {
-   "total": 2,
+   "total": 3,
    "by_state": {
-    "VIC": 1,
+    "VIC": 2,
     "SA": 1
    }
   }
@@ -327,13 +334,13 @@ window.daffWeeklyEmbedded = {
   "nsw_events": 88,
   "known_lga_28d": {
    "nsw": {
-    "known_lgas": 25,
+    "known_lgas": 26,
     "recent": 2,
-    "prev": 12
+    "prev": 13
    },
    "aus": {
-    "known_lgas": 128,
-    "recent": 17,
+    "known_lgas": 129,
+    "recent": 16,
     "prev": 24
    }
   },
@@ -391,7 +398,7 @@ window.daffWeeklyEmbedded = {
   ]
  },
  "species_birds": {
-  "Crested Tern": 471,
+  "Crested Tern": 472,
   "Silver Gull": 80,
   "Giant Petrel": 18,
   "Pacific Gull": 22,
@@ -400,6 +407,6 @@ window.daffWeeklyEmbedded = {
   "Little Penguin": 16,
   "Falcon & Other": 96
  },
- "bird_events": 738,
+ "bird_events": 739,
  "mammal_events": 23
 };
