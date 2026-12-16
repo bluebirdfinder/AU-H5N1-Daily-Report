@@ -1,5 +1,5 @@
 window.casesEventsEmbedded = {
-  "generated_at_utc": "2026-12-16T10:01:17Z",
+  "generated_at_utc": "2026-12-16T18:33:34Z",
   "total_events": 763,
   "negative_events": 2450,
   "hotline_reports": 85160,
