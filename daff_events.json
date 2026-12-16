@@ -1,14 +1,14 @@
 {
- "fetched_at_utc": "2026-12-15T16:20:39Z",
+ "fetched_at_utc": "2026-12-16T03:22:21Z",
  "source": "https://www.agriculture.gov.au/sites/default/files/documents/H5_bird_flu_events.xlsx",
- "total_events": 762,
+ "total_events": 763,
  "events_by_state": {
   "WA": 10,
   "SA": 355,
   "NSW": 88,
   "QLD": 2,
   "VIC": 252,
-  "TAS": 54,
+  "TAS": 55,
   "JBT": 1
  },
  "mammal_events": 23,
@@ -8393,6 +8393,17 @@
    "locality": "Port Melbourne",
    "common_name": "Greater Crested Tern",
    "scientific_name": "Thalasseus bergii",
+   "is_mammal": false
+  },
+  {
+   "record_id": "TAS-WB-054",
+   "date_sampled": "2026-12-11",
+   "jurisdiction": "TAS",
+   "state": "TAS",
+   "lga": "Glamorgan-Spring Bay",
+   "locality": "Bicheno",
+   "common_name": "Silver Gull",
+   "scientific_name": "Chroicocephalus novaehollandiae",
    "is_mammal": false
   }
  ]
