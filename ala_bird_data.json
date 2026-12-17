@@ -1,10 +1,10 @@
 {
-  "fetched_at_utc": "2026-12-17T02:57:21Z",
-  "fetched_at_taipei": "2026-12-17 10:57:21",
+  "fetched_at_utc": "2026-12-17T14:48:36Z",
+  "fetched_at_taipei": "2026-12-17 22:48:36",
   "source": "Atlas of Living Australia (Biocache API)",
   "available": true,
   "unavailable_reason": "",
-  "total_matched_in_ala": 19096087,
+  "total_matched_in_ala": 19096193,
   "sample_records_count": 100,
   "state_counts": {
     "Victoria": 36,
