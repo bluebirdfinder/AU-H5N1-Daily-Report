@@ -1,9 +1,9 @@
 window.gbifBirdDataEmbedded = {
-  "fetched_at_utc": "2026-12-16T18:35:15Z",
-  "fetched_at_taipei": "2026-12-17 02:35:15",
+  "fetched_at_utc": "2026-12-17T02:57:37Z",
+  "fetched_at_taipei": "2026-12-17 10:57:37",
   "source": "GBIF Global Biodiversity Information Facility (Excluding eBird duplicates)",
   "purpose": "Complement citizen science with scientific research, marine survey transects, and museum records",
-  "records_count": 425,
+  "records_count": 426,
   "records": [
     {
       "scientificName": "Thalasseus bergii",
@@ -459,17 +459,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Chroicocephalus novaehollandiae",
       "commonName": "Chroicocephalus novaehollandiae",
-      "lat": -35.1656,
-      "lng": 137.6345,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Chroicocephalus novaehollandiae",
-      "commonName": "Chroicocephalus novaehollandiae",
       "lat": -27.9779,
       "lng": 153.4217,
       "eventDate": "2026-09-18",
@@ -558,28 +547,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Chroicocephalus novaehollandiae",
       "commonName": "Chroicocephalus novaehollandiae",
-      "lat": -28.0019,
-      "lng": 153.431,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Chroicocephalus novaehollandiae",
-      "commonName": "Chroicocephalus novaehollandiae",
-      "lat": -16.9139,
-      "lng": 145.7724,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Chroicocephalus novaehollandiae",
-      "commonName": "Chroicocephalus novaehollandiae",
       "lat": -33.8733,
       "lng": 151.2059,
       "eventDate": "2026-09-18",
@@ -648,6 +615,28 @@ window.gbifBirdDataEmbedded = {
       "commonName": "Chroicocephalus novaehollandiae",
       "lat": -19.1873,
       "lng": 146.676,
+      "eventDate": "2026-09-19",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Chroicocephalus novaehollandiae",
+      "commonName": "Chroicocephalus novaehollandiae",
+      "lat": -37.9127,
+      "lng": 144.9853,
+      "eventDate": "2026-09-18",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Chroicocephalus novaehollandiae",
+      "commonName": "Chroicocephalus novaehollandiae",
+      "lat": -37.8104,
+      "lng": 144.9644,
       "eventDate": "2026-09-19",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
@@ -1757,28 +1746,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Limosa lapponica",
       "commonName": "Limosa lapponica",
-      "lat": -31.9553,
-      "lng": 152.5988,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Limosa lapponica",
-      "commonName": "Limosa lapponica",
-      "lat": -16.9065,
-      "lng": 145.7644,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Limosa lapponica",
-      "commonName": "Limosa lapponica",
       "lat": -41.1507,
       "lng": 146.5405,
       "eventDate": "2026-09-21",
@@ -1826,17 +1793,6 @@ window.gbifBirdDataEmbedded = {
       "lat": -23.4415,
       "lng": 151.9111,
       "eventDate": "2026-09-26",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Limosa lapponica",
-      "commonName": "Limosa lapponica",
-      "lat": -25.407,
-      "lng": 113.4933,
-      "eventDate": "2026-09-17",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -2041,6 +1997,39 @@ window.gbifBirdDataEmbedded = {
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
+      "scientificName": "Limosa lapponica",
+      "commonName": "Limosa lapponica",
+      "lat": -16.9046,
+      "lng": 145.7633,
+      "eventDate": "2026-09-20",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Limosa lapponica",
+      "commonName": "Limosa lapponica",
+      "lat": -19.2652,
+      "lng": 146.8369,
+      "eventDate": "2026-09-27",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Limosa lapponica",
+      "commonName": "Limosa lapponica",
+      "lat": -16.9172,
+      "lng": 145.7768,
+      "eventDate": "2026-09-24",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
       "scientificName": "Calidris canutus",
       "commonName": "Calidris canutus",
       "lat": -32.882,
@@ -2071,17 +2060,6 @@ window.gbifBirdDataEmbedded = {
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Calidris canutus",
-      "commonName": "Red Knot",
-      "lat": -32.883,
-      "lng": 151.7906,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "GBIF_RESEARCH",
-      "datasetName": "Academic & Marine Research Survey",
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
@@ -2332,6 +2310,17 @@ window.gbifBirdDataEmbedded = {
       "lat": -12.3348,
       "lng": 130.9043,
       "eventDate": "2026-11-17",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Calidris canutus",
+      "commonName": "Calidris canutus",
+      "lat": -42.79,
+      "lng": 147.5306,
+      "eventDate": "2026-11-29",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -2648,17 +2637,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Calidris ruficollis",
       "commonName": "Calidris ruficollis",
-      "lat": -31.956,
-      "lng": 152.5976,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Calidris ruficollis",
-      "commonName": "Calidris ruficollis",
       "lat": -38.0358,
       "lng": 144.5589,
       "eventDate": "2026-09-20",
@@ -2888,6 +2866,39 @@ window.gbifBirdDataEmbedded = {
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
+      "scientificName": "Calidris ruficollis",
+      "commonName": "Calidris ruficollis",
+      "lat": -16.9175,
+      "lng": 145.7756,
+      "eventDate": "2026-09-29",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Calidris ruficollis",
+      "commonName": "Calidris ruficollis",
+      "lat": -16.9158,
+      "lng": 145.7748,
+      "eventDate": "2026-09-28",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Calidris ruficollis",
+      "commonName": "Calidris ruficollis",
+      "lat": -12.632,
+      "lng": 143.4272,
+      "eventDate": "2026-09-18",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
       "scientificName": "Numenius madagascariensis",
       "commonName": "Numenius madagascariensis",
       "lat": -25.3901,
@@ -2915,17 +2926,6 @@ window.gbifBirdDataEmbedded = {
       "lat": -16.917,
       "lng": 145.7778,
       "eventDate": "2026-09-19",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Numenius madagascariensis",
-      "commonName": "Numenius madagascariensis",
-      "lat": -31.9557,
-      "lng": 152.5987,
-      "eventDate": "2026-09-17",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -2970,17 +2970,6 @@ window.gbifBirdDataEmbedded = {
       "lat": -32.8822,
       "lng": 151.7905,
       "eventDate": "2026-09-21",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Numenius madagascariensis",
-      "commonName": "Numenius madagascariensis",
-      "lat": -31.9521,
-      "lng": 152.5965,
-      "eventDate": "2026-09-17",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -3196,6 +3185,28 @@ window.gbifBirdDataEmbedded = {
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
+      "scientificName": "Numenius madagascariensis",
+      "commonName": "Numenius madagascariensis",
+      "lat": -16.907,
+      "lng": 145.7648,
+      "eventDate": "2026-09-23",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Numenius madagascariensis",
+      "commonName": "Far Eastern Curlew",
+      "lat": -12.4266,
+      "lng": 130.8621,
+      "eventDate": "2026-09-25",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "GBIF_RESEARCH",
+      "datasetName": "Academic & Marine Research Survey",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
       "scientificName": "Anas gracilis",
       "commonName": "Grey Teal",
       "lat": -27.5739,
@@ -3352,17 +3363,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Anas gracilis",
       "commonName": "Anas gracilis",
-      "lat": -35.0707,
-      "lng": 138.8839,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Anas gracilis",
-      "commonName": "Anas gracilis",
       "lat": -33.9019,
       "lng": 151.2379,
       "eventDate": "2026-09-19",
@@ -3451,17 +3451,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Anas gracilis",
       "commonName": "Anas gracilis",
-      "lat": -35.0705,
-      "lng": 138.8868,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Anas gracilis",
-      "commonName": "Anas gracilis",
       "lat": -35.3143,
       "lng": 149.1617,
       "eventDate": "2026-09-18",
@@ -3476,6 +3465,28 @@ window.gbifBirdDataEmbedded = {
       "lat": -35.526,
       "lng": 138.8054,
       "eventDate": "2026-09-20",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Anas gracilis",
+      "commonName": "Anas gracilis",
+      "lat": -33.343,
+      "lng": 115.6299,
+      "eventDate": "2026-09-18",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Anas gracilis",
+      "commonName": "Anas gracilis",
+      "lat": -34.9973,
+      "lng": 138.5477,
+      "eventDate": "2026-09-18",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -3550,17 +3561,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Pelecanus conspicillatus",
       "commonName": "Pelecanus conspicillatus",
-      "lat": -32.9254,
-      "lng": 151.7804,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Pelecanus conspicillatus",
-      "commonName": "Pelecanus conspicillatus",
       "lat": -31.9139,
       "lng": 115.8024,
       "eventDate": "2026-09-18",
@@ -3583,17 +3583,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Pelecanus conspicillatus",
       "commonName": "Pelecanus conspicillatus",
-      "lat": -34.7061,
-      "lng": 137.8778,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Pelecanus conspicillatus",
-      "commonName": "Pelecanus conspicillatus",
       "lat": -32.2849,
       "lng": 115.7146,
       "eventDate": "2026-09-19",
@@ -3605,31 +3594,9 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Pelecanus conspicillatus",
       "commonName": "Pelecanus conspicillatus",
-      "lat": -35.1382,
-      "lng": 150.7395,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Pelecanus conspicillatus",
-      "commonName": "Pelecanus conspicillatus",
       "lat": -16.9189,
       "lng": 145.7769,
       "eventDate": "2026-09-20",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Pelecanus conspicillatus",
-      "commonName": "Pelecanus conspicillatus",
-      "lat": -16.9125,
-      "lng": 145.7747,
-      "eventDate": "2026-09-17",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -3660,31 +3627,9 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Pelecanus conspicillatus",
       "commonName": "Pelecanus conspicillatus",
-      "lat": -25.2465,
-      "lng": 152.8274,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Pelecanus conspicillatus",
-      "commonName": "Pelecanus conspicillatus",
       "lat": -16.9178,
       "lng": 145.7774,
       "eventDate": "2026-09-19",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Pelecanus conspicillatus",
-      "commonName": "Pelecanus conspicillatus",
-      "lat": -34.7052,
-      "lng": 137.8775,
-      "eventDate": "2026-09-17",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -3812,6 +3757,72 @@ window.gbifBirdDataEmbedded = {
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
+      "scientificName": "Pelecanus conspicillatus",
+      "commonName": "Pelecanus conspicillatus",
+      "lat": -28.0981,
+      "lng": 153.4561,
+      "eventDate": "2026-09-19",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Pelecanus conspicillatus",
+      "commonName": "Pelecanus conspicillatus",
+      "lat": -27.9766,
+      "lng": 153.4214,
+      "eventDate": "2026-09-18",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Pelecanus conspicillatus",
+      "commonName": "Pelecanus conspicillatus",
+      "lat": -35.0706,
+      "lng": 138.5656,
+      "eventDate": "2026-09-19",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Pelecanus conspicillatus",
+      "commonName": "Pelecanus conspicillatus",
+      "lat": -35.1492,
+      "lng": 138.4647,
+      "eventDate": "2026-09-21",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Pelecanus conspicillatus",
+      "commonName": "Pelecanus conspicillatus",
+      "lat": -32.5542,
+      "lng": 115.7335,
+      "eventDate": "2026-09-18",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Pelecanus conspicillatus",
+      "commonName": "Pelecanus conspicillatus",
+      "lat": -16.9102,
+      "lng": 145.7692,
+      "eventDate": "2026-09-21",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
       "scientificName": "Calidris ferruginea",
       "commonName": "Calidris ferruginea",
       "lat": -35.3732,
@@ -3861,17 +3872,6 @@ window.gbifBirdDataEmbedded = {
       "lat": -17.9793,
       "lng": 122.3366,
       "eventDate": "2026-09-18",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "GBIF_RESEARCH",
-      "datasetName": "Academic & Marine Research Survey",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Calidris ferruginea",
-      "commonName": "Curlew Sandpiper",
-      "lat": -32.883,
-      "lng": 151.7905,
-      "eventDate": "2026-09-17",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "GBIF_RESEARCH",
       "datasetName": "Academic & Marine Research Survey",
@@ -4076,6 +4076,17 @@ window.gbifBirdDataEmbedded = {
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
+      "scientificName": "Calidris ferruginea",
+      "commonName": "Calidris ferruginea",
+      "lat": -27.3243,
+      "lng": 153.1161,
+      "eventDate": "2026-11-10",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
       "scientificName": "Cygnus atratus",
       "commonName": "Black Swan",
       "lat": -27.521,
@@ -4199,17 +4210,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Cygnus atratus",
       "commonName": "Cygnus atratus",
-      "lat": -37.9113,
-      "lng": 145.2302,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Cygnus atratus",
-      "commonName": "Cygnus atratus",
       "lat": -35.7526,
       "lng": 138.0275,
       "eventDate": "2026-09-21",
@@ -4298,17 +4298,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Cygnus atratus",
       "commonName": "Cygnus atratus",
-      "lat": -31.9771,
-      "lng": 115.9344,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Cygnus atratus",
-      "commonName": "Cygnus atratus",
       "lat": -33.9041,
       "lng": 151.2272,
       "eventDate": "2026-09-19",
@@ -4364,17 +4353,6 @@ window.gbifBirdDataEmbedded = {
     {
       "scientificName": "Cygnus atratus",
       "commonName": "Cygnus atratus",
-      "lat": -30.6815,
-      "lng": 151.5034,
-      "eventDate": "2026-09-17",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Cygnus atratus",
-      "commonName": "Cygnus atratus",
       "lat": -34.9986,
       "lng": 138.547,
       "eventDate": "2026-09-18",
@@ -4400,6 +4378,39 @@ window.gbifBirdDataEmbedded = {
       "lat": -37.9958,
       "lng": 145.1275,
       "eventDate": "2026-09-19",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Cygnus atratus",
+      "commonName": "Cygnus atratus",
+      "lat": -34.9195,
+      "lng": 138.5959,
+      "eventDate": "2026-09-18",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Cygnus atratus",
+      "commonName": "Cygnus atratus",
+      "lat": -32.0234,
+      "lng": 115.9221,
+      "eventDate": "2026-09-20",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Cygnus atratus",
+      "commonName": "Cygnus atratus",
+      "lat": -32.0164,
+      "lng": 115.9306,
+      "eventDate": "2026-09-20",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -4455,17 +4466,6 @@ window.gbifBirdDataEmbedded = {
       "lat": -12.5508,
       "lng": 131.0805,
       "eventDate": "2026-09-20",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Anseranas semipalmata",
-      "commonName": "Anseranas semipalmata",
-      "lat": -27.0639,
-      "lng": 153.1544,
-      "eventDate": "2026-09-17",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
@@ -4675,6 +4675,17 @@ window.gbifBirdDataEmbedded = {
       "lat": -38.0079,
       "lng": 145.1286,
       "eventDate": "2026-09-25",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "iNaturalist",
+      "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Anseranas semipalmata",
+      "commonName": "Anseranas semipalmata",
+      "lat": -12.4259,
+      "lng": 130.9383,
+      "eventDate": "2026-09-27",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
