@@ -1,5 +1,5 @@
 window.daffWeeklyEmbedded = {
- "fetched_at_utc": "2026-12-20T13:58:37Z",
+ "fetched_at_utc": "2026-12-21T01:42:27Z",
  "total_events": 763,
  "dated_events": 762,
  "undated_events": 1,
@@ -240,9 +240,14 @@ window.daffWeeklyEmbedded = {
    "start": "2026-12-14",
    "total": 0,
    "by_state": {}
+  },
+  {
+   "start": "2026-12-21",
+   "total": 0,
+   "by_state": {}
   }
  ],
- "incomplete_from": "2026-12-07",
+ "incomplete_from": "2026-12-14",
  "monthly": {
   "2026-06": {
    "total": 7,
