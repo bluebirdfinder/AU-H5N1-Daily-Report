@@ -1,14 +1,14 @@
 window.casesEventsEmbedded = {
-  "generated_at_utc": "2026-12-21T01:41:35Z",
-  "total_events": 763,
+  "generated_at_utc": "2026-12-21T17:26:05Z",
+  "total_events": 764,
   "negative_events": 2450,
-  "hotline_reports": 85466,
+  "hotline_reports": 85698,
   "negative_events_live": false,
   "hotline_reports_live": true,
   "events_by_state": {
     "JBT": 1,
     "WA": 10,
-    "SA": 355,
+    "SA": 356,
     "VIC": 252,
     "NSW": 88,
     "QLD": 2,
