@@ -1,5 +1,5 @@
 window.daffMammalEmbedded = {
-  "fetched_at_utc": "2026-12-22T15:28:17Z",
+  "fetched_at_utc": "2026-12-23T03:00:43Z",
   "total_events": 764,
   "mammal_events": 23,
   "by_state": {

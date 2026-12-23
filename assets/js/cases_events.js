@@ -1,8 +1,8 @@
 window.casesEventsEmbedded = {
-  "generated_at_utc": "2026-12-22T15:27:25Z",
+  "generated_at_utc": "2026-12-23T02:59:53Z",
   "total_events": 764,
   "negative_events": 2450,
-  "hotline_reports": 86287,
+  "hotline_reports": 86364,
   "negative_events_live": false,
   "hotline_reports_live": true,
   "events_by_state": {
