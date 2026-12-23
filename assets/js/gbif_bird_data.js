@@ -1,9 +1,9 @@
 window.gbifBirdDataEmbedded = {
-  "fetched_at_utc": "2026-12-23T03:01:37Z",
-  "fetched_at_taipei": "2026-12-23 11:01:37",
+  "fetched_at_utc": "2026-12-23T15:24:56Z",
+  "fetched_at_taipei": "2026-12-23 23:24:56",
   "source": "GBIF Global Biodiversity Information Facility (Excluding eBird duplicates)",
   "purpose": "Complement citizen science with scientific research, marine survey transects, and museum records",
-  "records_count": 429,
+  "records_count": 430,
   "records": [
     {
       "scientificName": "Thalasseus bergii",
@@ -1125,6 +1125,17 @@ window.gbifBirdDataEmbedded = {
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
       "datasetName": "iNaturalist research-grade observations",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Puffinus pacificus",
+      "commonName": "Wedge-tailed Shearwater",
+      "lat": -34.4775,
+      "lng": 150.7959,
+      "eventDate": "2026-09-30",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "Department of Climate Change, Energy, the Environment and Water",
+      "datasetName": "DPIE Data from Scientific Licences dataset",
       "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
     },
     {
@@ -2306,6 +2317,28 @@ window.gbifBirdDataEmbedded = {
     },
     {
       "scientificName": "Calidris canutus",
+      "commonName": "Red Knot",
+      "lat": -34.9535,
+      "lng": 150.7628,
+      "eventDate": "2026-10-25",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "Department of Climate Change, Energy, the Environment and Water",
+      "datasetName": "DPIE Data from Scientific Licences dataset",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Calidris canutus",
+      "commonName": "Red Knot",
+      "lat": -34.8618,
+      "lng": 150.7472,
+      "eventDate": "2026-10-28",
+      "basisOfRecord": "HUMAN_OBSERVATION",
+      "institutionCode": "Department of Climate Change, Energy, the Environment and Water",
+      "datasetName": "DPIE Data from Scientific Licences dataset",
+      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
+    },
+    {
+      "scientificName": "Calidris canutus",
       "commonName": "Calidris canutus",
       "lat": -34.0161,
       "lng": 151.1253,
@@ -2364,28 +2397,6 @@ window.gbifBirdDataEmbedded = {
       "commonName": "Calidris canutus",
       "lat": -31.4076,
       "lng": 152.9045,
-      "eventDate": "2026-11-28",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Calidris canutus",
-      "commonName": "Calidris canutus",
-      "lat": -27.0492,
-      "lng": 153.1352,
-      "eventDate": "2026-11-27",
-      "basisOfRecord": "HUMAN_OBSERVATION",
-      "institutionCode": "iNaturalist",
-      "datasetName": "iNaturalist research-grade observations",
-      "source": "GBIF Academic/Museum/Marine Survey (Non-eBird)"
-    },
-    {
-      "scientificName": "Calidris canutus",
-      "commonName": "Calidris canutus",
-      "lat": -32.8832,
-      "lng": 151.7912,
       "eventDate": "2026-11-28",
       "basisOfRecord": "HUMAN_OBSERVATION",
       "institutionCode": "iNaturalist",
