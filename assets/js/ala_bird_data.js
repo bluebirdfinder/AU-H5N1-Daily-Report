@@ -1,6 +1,6 @@
 window.alaBirdDataEmbedded = {
-  "fetched_at_utc": "2026-12-24T03:00:01Z",
-  "fetched_at_taipei": "2026-12-24 11:00:01",
+  "fetched_at_utc": "2026-12-24T15:18:13Z",
+  "fetched_at_taipei": "2026-12-24 23:18:13",
   "source": "Atlas of Living Australia (Biocache API)",
   "available": true,
   "unavailable_reason": "",
