@@ -1,6 +1,6 @@
 window.gbifBirdDataEmbedded = {
-  "fetched_at_utc": "2026-12-30T03:09:44Z",
-  "fetched_at_taipei": "2026-12-30 11:09:44",
+  "fetched_at_utc": "2026-12-30T15:43:13Z",
+  "fetched_at_taipei": "2026-12-30 23:43:13",
   "source": "GBIF Global Biodiversity Information Facility (Excluding eBird duplicates)",
   "purpose": "Complement citizen science with scientific research, marine survey transects, and museum records",
   "records_count": 413,
