@@ -1,8 +1,8 @@
 window.casesEventsEmbedded = {
-  "generated_at_utc": "2026-12-30T15:41:39Z",
-  "total_events": 764,
+  "generated_at_utc": "2026-12-31T03:14:25Z",
+  "total_events": 765,
   "negative_events": 2450,
-  "hotline_reports": 87019,
+  "hotline_reports": 87450,
   "negative_events_live": false,
   "hotline_reports_live": true,
   "events_by_state": {
@@ -12,7 +12,7 @@ window.casesEventsEmbedded = {
     "VIC": 252,
     "NSW": 88,
     "QLD": 2,
-    "TAS": 55,
+    "TAS": 56,
     "NT": 0,
     "ACT": 0
   },
