@@ -1,7 +1,7 @@
 {
- "fetched_at_utc": "2027-01-01T03:27:22Z",
+ "fetched_at_utc": "2027-01-01T16:16:38Z",
  "available": false,
- "unavailable_reason": "gbif: 今年所有週查詢皆失敗; ala: 今年所有週查詢皆失敗",
+ "unavailable_reason": "gbif: 今年所有週查詢皆失敗; ala: HTTPSConnectionPool(host='api.ala.org.au', port=443): Read timed out. (read timeout=20)",
  "species": [
   "Limosa lapponica",
   "Limosa limosa",
