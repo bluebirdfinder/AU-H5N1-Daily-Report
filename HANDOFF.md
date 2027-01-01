@@ -28,7 +28,8 @@ assets/js/policy_status.js ＝ 首頁政策卡與風險站共用的政策資料�
 ### 可直接做
 | 事項 | 說明 |
 |---|---|
-| 昆士蘭政策頁網址（**未確認**） | 12/10 已把 `h5n1.py` 的 QLD 來源改為 `…/agriculture/alerts/avian-influenza/current-situation`（搜尋找到、沙盒連不到無法實抓）。下次排程後讀 log：QLD 那行不應再是 404 |
+| 昆士蘭政策頁連結收尾 | **抓取已確認修好**：12/10 手動排程（run 48551802967）log 顯示新網址 `…/alerts/avian-influenza/current-situation` 以 curl_cffi 成功（187,082 字元）。剩下：`h5n1.py` 頁尾與文案裡兩個 QLD 超連結（約 1970、1980 行）仍是舊網址，使用者點了會 404，可改成 `…/alerts/avian-influenza` 或 current-situation |
+| Gemini 週報文字生成 | 12/10 加了 30 秒冷卻後同次仍 429 全滅（數字不受影響，來自官方逐筆檔）。不猜新模型名；需要真實 log 證實可用的第二個模型才換 |
 
 ### 長期未解
 - 抽驗強度沒有可靠數據：數字下降不可解讀為疫情趨緩。
